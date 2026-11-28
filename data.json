@@ -1,47 +1,16 @@
 {
-  "generated_at": "2026-11-28T16:04:03Z",
+  "generated_at": "2026-11-28T20:29:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
-    {
-      "symbol": "INJ",
-      "tf": "15m",
-      "side": "SHORT",
-      "entry": 6.193668881269274,
-      "entry_kind": "limit",
-      "pending_fill": false,
-      "ttl_deadline": null,
-      "sl": 6.255605570081967,
-      "effective_stop": 6.255605570081967,
-      "tp1": 6.150313199100389,
-      "tp2": 6.100763848050235,
-      "tp3": 6.069795503643889,
-      "max_tp_hit": 0,
-      "rr": 1.5,
-      "probability": 83,
-      "setup_type": "Pullback / Structure reaction",
-      "open_time": "2026-11-28T13:45:25Z",
-      "current_price": 6.201,
-      "pnl_percent": -0.12,
-      "reasons": [
-        "Цена пробила поддержку 6.1410",
-        "Объём подтверждает пробой (2.0× от среднего)",
-        "Хорошее тело свечи (61%)",
-        "EMA20 < EMA50 < EMA200 — нисходящая структура",
-        "RSI 30.8 — здоровая зона для шорта",
-        "Медвежья свеча подтверждает пробой",
-        "4h согласен с направлением",
-        "FVG поддерживает направление"
-      ]
-    },
     {
       "symbol": "ENA",
       "tf": "15m",
       "side": "SHORT",
       "entry": 0.10044347844037034,
-      "entry_kind": "pending",
-      "pending_fill": true,
-      "ttl_deadline": "2026-11-28T19:45:00Z",
+      "entry_kind": "limit",
+      "pending_fill": false,
+      "ttl_deadline": null,
       "sl": 0.10144791322477405,
       "effective_stop": 0.10144791322477405,
       "tp1": 0.09974037409128775,
@@ -52,8 +21,8 @@
       "probability": 83,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-11-28T15:45:10Z",
-      "current_price": 0.09955,
-      "pnl_percent": null,
+      "current_price": 0.10043,
+      "pnl_percent": 0.01,
       "reasons": [
         "Цена пробила поддержку 0.09956",
         "Объём подтверждает пробой (1.8× от среднего)",
@@ -67,6 +36,21 @@
     }
   ],
   "history": [
+    {
+      "symbol": "INJ",
+      "tf": "15m",
+      "side": "SHORT",
+      "result": "BE",
+      "status": "be",
+      "entry_kind": "limit",
+      "pnl_percent": 0.42,
+      "r_multiple": 0.42,
+      "setup_type": "Pullback / Structure reaction",
+      "max_tp_hit": 1,
+      "open_time": "2026-11-28T13:45:25Z",
+      "close_time": "2026-11-28T18:42:59Z",
+      "rr": 1.5
+    },
     {
       "symbol": "ETH",
       "tf": "15m",
@@ -3051,56 +3035,41 @@
       "open_time": "2026-09-22T19:30:33Z",
       "close_time": "2026-09-23T06:33:23Z",
       "rr": 1.5
-    },
-    {
-      "symbol": "NEAR",
-      "tf": "15m",
-      "side": "LONG",
-      "result": "SL",
-      "status": "sl",
-      "entry_kind": "fallback",
-      "pnl_percent": -6.99,
-      "r_multiple": -1.0,
-      "setup_type": "Pullback / Structure reaction",
-      "max_tp_hit": 0,
-      "open_time": "2026-09-22T08:45:56Z",
-      "close_time": "2026-09-22T20:08:23Z",
-      "rr": 1.5
     }
   ],
   "stats": {
     "all": {
-      "total": 1108,
+      "total": 1109,
       "tp": 168,
       "sl": 476,
-      "be": 464,
-      "winrate": 15.2,
-      "effective_winrate": 57.0,
-      "sum_pnl": -9.15,
-      "r_result": 5.83,
-      "deposit_result": 0.58
+      "be": 465,
+      "winrate": 15.1,
+      "effective_winrate": 57.1,
+      "sum_pnl": -8.73,
+      "r_result": 6.25,
+      "deposit_result": 0.63
     },
     "today": {
-      "total": 3,
+      "total": 4,
       "tp": 1,
       "sl": 1,
-      "be": 1,
-      "winrate": 33.3,
-      "effective_winrate": 66.7,
-      "sum_pnl": -1.03,
-      "r_result": 0.88,
-      "deposit_result": 0.09
+      "be": 2,
+      "winrate": 25.0,
+      "effective_winrate": 75.0,
+      "sum_pnl": -0.61,
+      "r_result": 1.3,
+      "deposit_result": 0.13
     },
     "week": {
-      "total": 25,
+      "total": 26,
       "tp": 1,
       "sl": 8,
-      "be": 16,
-      "winrate": 4.0,
-      "effective_winrate": 68.0,
-      "sum_pnl": -1.93,
-      "r_result": 0.54,
-      "deposit_result": 0.05
+      "be": 17,
+      "winrate": 3.8,
+      "effective_winrate": 69.2,
+      "sum_pnl": -1.51,
+      "r_result": 0.96,
+      "deposit_result": 0.1
     }
   },
   "symbols_30d": [
@@ -3165,6 +3134,11 @@
       "n": 8
     },
     {
+      "symbol": "INJ",
+      "r": -0.12,
+      "n": 9
+    },
+    {
       "symbol": "AAVE",
       "r": -0.22,
       "n": 2
@@ -3178,11 +3152,6 @@
       "symbol": "GRAM",
       "r": -0.38,
       "n": 5
-    },
-    {
-      "symbol": "INJ",
-      "r": -0.54,
-      "n": 8
     },
     {
       "symbol": "NEAR",
