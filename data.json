@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:49:02Z",
+  "generated_at": "2026-11-28T15:19:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -8,9 +8,9 @@
       "tf": "15m",
       "side": "SHORT",
       "entry": 6.193668881269274,
-      "entry_kind": "pending",
-      "pending_fill": true,
-      "ttl_deadline": "2026-11-28T17:45:00Z",
+      "entry_kind": "limit",
+      "pending_fill": false,
+      "ttl_deadline": null,
       "sl": 6.255605570081967,
       "effective_stop": 6.255605570081967,
       "tp1": 6.150313199100389,
@@ -21,8 +21,8 @@
       "probability": 83,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-11-28T13:45:25Z",
-      "current_price": 6.146,
-      "pnl_percent": null,
+      "current_price": 6.184,
+      "pnl_percent": 0.16,
       "reasons": [
         "Цена пробила поддержку 6.1410",
         "Объём подтверждает пробой (2.0× от среднего)",
@@ -3075,18 +3075,18 @@
   "symbols_30d": [
     {
       "symbol": "BTC",
-      "r": 4.64,
-      "n": 7
+      "r": 5.64,
+      "n": 6
+    },
+    {
+      "symbol": "AVAX",
+      "r": 3.84,
+      "n": 6
     },
     {
       "symbol": "HBAR",
       "r": 3.14,
       "n": 5
-    },
-    {
-      "symbol": "AVAX",
-      "r": 2.84,
-      "n": 7
     },
     {
       "symbol": "SUI",
@@ -3099,8 +3099,23 @@
       "n": 2
     },
     {
+      "symbol": "ETH",
+      "r": 1.3,
+      "n": 4
+    },
+    {
       "symbol": "ENA",
       "r": 1.3,
+      "n": 4
+    },
+    {
+      "symbol": "ADA",
+      "r": 1.26,
+      "n": 3
+    },
+    {
+      "symbol": "DOT",
+      "r": 0.62,
       "n": 4
     },
     {
@@ -3112,16 +3127,6 @@
       "symbol": "BNB",
       "r": 0.42,
       "n": 1
-    },
-    {
-      "symbol": "ETH",
-      "r": 0.3,
-      "n": 5
-    },
-    {
-      "symbol": "ADA",
-      "r": 0.26,
-      "n": 4
     },
     {
       "symbol": "XRP",
@@ -3140,11 +3145,6 @@
     },
     {
       "symbol": "GRAM",
-      "r": -0.38,
-      "n": 5
-    },
-    {
-      "symbol": "DOT",
       "r": -0.38,
       "n": 5
     },
