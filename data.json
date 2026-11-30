@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:49:01Z",
+  "generated_at": "2026-11-30T07:59:01Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [],
@@ -3018,33 +3018,33 @@
       "deposit_result": 1.0
     },
     "today": {
-      "total": 4,
-      "tp": 2,
+      "total": 0,
+      "tp": 0,
       "sl": 0,
-      "be": 2,
-      "winrate": 50.0,
-      "effective_winrate": 100.0,
-      "sum_pnl": 3.76,
-      "r_result": 3.76,
-      "deposit_result": 0.38
+      "be": 0,
+      "winrate": 0.0,
+      "effective_winrate": 0.0,
+      "sum_pnl": 0,
+      "r_result": 0,
+      "deposit_result": 0.0
     },
     "week": {
-      "total": 30,
+      "total": 28,
       "tp": 3,
       "sl": 8,
-      "be": 19,
-      "winrate": 10.0,
-      "effective_winrate": 73.3,
-      "sum_pnl": 2.25,
-      "r_result": 4.72,
-      "deposit_result": 0.47
+      "be": 17,
+      "winrate": 10.7,
+      "effective_winrate": 71.4,
+      "sum_pnl": -0.25,
+      "r_result": 3.88,
+      "deposit_result": 0.39
     }
   },
   "symbols_30d": [
     {
       "symbol": "BTC",
-      "r": 5.64,
-      "n": 6
+      "r": 5.22,
+      "n": 5
     },
     {
       "symbol": "AVAX",
@@ -3072,11 +3072,6 @@
       "n": 5
     },
     {
-      "symbol": "SOL",
-      "r": 1.56,
-      "n": 2
-    },
-    {
       "symbol": "ETH",
       "r": 1.3,
       "n": 4
@@ -3090,6 +3085,16 @@
       "symbol": "AAVE",
       "r": 1.24,
       "n": 3
+    },
+    {
+      "symbol": "SOL",
+      "r": 0.78,
+      "n": 1
+    },
+    {
+      "symbol": "GRAM",
+      "r": 0.62,
+      "n": 4
     },
     {
       "symbol": "LINK",
@@ -3110,11 +3115,6 @@
       "symbol": "LTC",
       "r": -0.32,
       "n": 6
-    },
-    {
-      "symbol": "GRAM",
-      "r": -0.38,
-      "n": 5
     },
     {
       "symbol": "NEAR",
