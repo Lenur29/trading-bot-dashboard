@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T21:59:03Z",
+  "generated_at": "2026-12-01T22:04:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 75,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-01T09:36:13Z",
-      "current_price": 0.984,
-      "pnl_percent": -1.4,
+      "current_price": 0.983,
+      "pnl_percent": -1.5,
       "reasons": [
         "Цена пробила сопротивление 0.97900",
         "Уровень 0.97900 тестировался 7 раз",
@@ -52,8 +52,8 @@
       "probability": 76,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-01T15:00:28Z",
-      "current_price": 0.9569,
-      "pnl_percent": 0.33,
+      "current_price": 0.9557,
+      "pnl_percent": 0.21,
       "reasons": [
         "Цена пробила сопротивление 0.95260",
         "Уровень 0.95260 тестировался 4 раз",
@@ -83,8 +83,8 @@
       "probability": 74,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-01T15:00:28Z",
-      "current_price": 569.46,
-      "pnl_percent": 1.23,
+      "current_price": 569.28,
+      "pnl_percent": 1.19,
       "reasons": [
         "Цена пробила сопротивление 562.250",
         "Уровень 562.250 тестировался 3 раз",
@@ -114,8 +114,8 @@
       "probability": 77,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-01T18:45:14Z",
-      "current_price": 3.238,
-      "pnl_percent": -0.88,
+      "current_price": 3.228,
+      "pnl_percent": -1.19,
       "reasons": [
         "Цена пробила сопротивление 3.3080",
         "Объём подтверждает пробой (1.6× от среднего)",
@@ -3143,26 +3143,26 @@
       "deposit_result": 0.99
     },
     "today": {
-      "total": 7,
+      "total": 0,
       "tp": 0,
-      "sl": 4,
-      "be": 3,
+      "sl": 0,
+      "be": 0,
       "winrate": 0.0,
-      "effective_winrate": 42.9,
-      "sum_pnl": -4.35,
-      "r_result": -2.38,
-      "deposit_result": -0.24
+      "effective_winrate": 0.0,
+      "sum_pnl": 0,
+      "r_result": 0,
+      "deposit_result": 0.0
     },
     "week": {
-      "total": 37,
+      "total": 32,
       "tp": 4,
-      "sl": 11,
-      "be": 22,
-      "winrate": 10.8,
-      "effective_winrate": 70.3,
-      "sum_pnl": 5.91,
-      "r_result": 4.8,
-      "deposit_result": 0.48
+      "sl": 10,
+      "be": 18,
+      "winrate": 12.5,
+      "effective_winrate": 68.8,
+      "sum_pnl": 3.67,
+      "r_result": 4.12,
+      "deposit_result": 0.41
     }
   },
   "symbols_30d": [
