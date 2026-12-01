@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T15:09:04Z",
+  "generated_at": "2026-12-01T15:14:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 75,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-01T09:36:13Z",
-      "current_price": 0.99,
-      "pnl_percent": -0.8,
+      "current_price": 0.988,
+      "pnl_percent": -1.0,
       "reasons": [
         "Цена пробила сопротивление 0.97900",
         "Уровень 0.97900 тестировался 7 раз",
@@ -32,37 +32,6 @@
         "RSI 66.9 — здоровая зона для лонга",
         "Бычья свеча подтверждает пробой",
         "FVG поддерживает направление"
-      ]
-    },
-    {
-      "symbol": "ENA",
-      "tf": "15m",
-      "side": "LONG",
-      "entry": 0.10731630750216421,
-      "entry_kind": "limit",
-      "pending_fill": false,
-      "ttl_deadline": null,
-      "sl": 0.10570301591707454,
-      "effective_stop": 0.10780029497769111,
-      "tp1": 0.10844561161172699,
-      "tp2": 0.10973624487979872,
-      "tp3": 0.11054289067234356,
-      "max_tp_hit": 2,
-      "rr": 1.4999999999999982,
-      "probability": 76,
-      "setup_type": "Pullback / Structure reaction",
-      "open_time": "2026-12-01T11:16:13Z",
-      "current_price": 0.10825,
-      "pnl_percent": 0.87,
-      "reasons": [
-        "Цена пробила сопротивление 0.10787",
-        "Объём выше среднего (1.4×)",
-        "Сильное тело свечи (91%)",
-        "EMA20 > EMA50 > EMA200 — восходящая структура",
-        "RSI 68.0 — здоровая зона для лонга",
-        "Бычья свеча подтверждает пробой",
-        "FVG поддерживает направление",
-        "BTC согласуется с направлением (+0.37%)"
       ]
     },
     {
@@ -83,8 +52,8 @@
       "probability": 76,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-01T15:00:28Z",
-      "current_price": 0.9517,
-      "pnl_percent": -0.21,
+      "current_price": 0.95,
+      "pnl_percent": -0.39,
       "reasons": [
         "Цена пробила сопротивление 0.95260",
         "Уровень 0.95260 тестировался 4 раз",
@@ -114,8 +83,8 @@
       "probability": 74,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-01T15:00:28Z",
-      "current_price": 561.4,
-      "pnl_percent": -0.21,
+      "current_price": 560.75,
+      "pnl_percent": -0.32,
       "reasons": [
         "Цена пробила сопротивление 562.250",
         "Уровень 562.250 тестировался 3 раз",
@@ -129,6 +98,21 @@
     }
   ],
   "history": [
+    {
+      "symbol": "ENA",
+      "tf": "15m",
+      "side": "LONG",
+      "result": "BE",
+      "status": "be",
+      "entry_kind": "limit",
+      "pnl_percent": 1.17,
+      "r_multiple": 0.78,
+      "setup_type": "Pullback / Structure reaction",
+      "max_tp_hit": 2,
+      "open_time": "2026-12-01T11:16:13Z",
+      "close_time": "2026-12-01T15:13:59Z",
+      "rr": 1.4999999999999982
+    },
     {
       "symbol": "AAVE",
       "tf": "15m",
@@ -3113,56 +3097,41 @@
       "open_time": "2026-09-26T12:45:32Z",
       "close_time": "2026-09-26T16:45:21Z",
       "rr": 1.5
-    },
-    {
-      "symbol": "LTC",
-      "tf": "15m",
-      "side": "LONG",
-      "result": "SL",
-      "status": "sl",
-      "entry_kind": "limit",
-      "pnl_percent": -1.02,
-      "r_multiple": -1.0,
-      "setup_type": "Pullback / Structure reaction",
-      "max_tp_hit": 0,
-      "open_time": "2026-09-26T10:15:35Z",
-      "close_time": "2026-09-26T12:28:22Z",
-      "rr": 1.4999999999999964
     }
   ],
   "stats": {
     "all": {
-      "total": 1121,
+      "total": 1122,
       "tp": 171,
       "sl": 480,
-      "be": 470,
-      "winrate": 15.3,
+      "be": 471,
+      "winrate": 15.2,
       "effective_winrate": 57.2,
-      "sum_pnl": -7.7,
-      "r_result": 8.73,
-      "deposit_result": 0.87
+      "sum_pnl": -6.52,
+      "r_result": 9.51,
+      "deposit_result": 0.95
     },
     "today": {
-      "total": 5,
+      "total": 6,
       "tp": 0,
       "sl": 4,
-      "be": 1,
+      "be": 2,
       "winrate": 0.0,
-      "effective_winrate": 20.0,
-      "sum_pnl": -6.1,
-      "r_result": -3.58,
-      "deposit_result": -0.36
+      "effective_winrate": 33.3,
+      "sum_pnl": -4.93,
+      "r_result": -2.8,
+      "deposit_result": -0.28
     },
     "week": {
-      "total": 35,
+      "total": 36,
       "tp": 4,
       "sl": 11,
-      "be": 20,
-      "winrate": 11.4,
-      "effective_winrate": 68.6,
-      "sum_pnl": 4.15,
-      "r_result": 3.6,
-      "deposit_result": 0.36
+      "be": 21,
+      "winrate": 11.1,
+      "effective_winrate": 69.4,
+      "sum_pnl": 5.32,
+      "r_result": 4.38,
+      "deposit_result": 0.44
     }
   },
   "symbols_30d": [
@@ -3187,6 +3156,11 @@
       "n": 7
     },
     {
+      "symbol": "ENA",
+      "r": 2.5,
+      "n": 6
+    },
+    {
       "symbol": "ETH",
       "r": 2.3,
       "n": 3
@@ -3194,11 +3168,6 @@
     {
       "symbol": "DOT",
       "r": 2.08,
-      "n": 5
-    },
-    {
-      "symbol": "ENA",
-      "r": 1.72,
       "n": 5
     },
     {
