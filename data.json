@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:59:04Z",
+  "generated_at": "2026-12-01T15:04:04Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 75,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-01T09:36:13Z",
-      "current_price": 0.997,
-      "pnl_percent": -0.1,
+      "current_price": 0.993,
+      "pnl_percent": -0.5,
       "reasons": [
         "Цена пробила сопротивление 0.97900",
         "Уровень 0.97900 тестировался 7 раз",
@@ -52,8 +52,8 @@
       "probability": 76,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-01T11:16:13Z",
-      "current_price": 0.10949,
-      "pnl_percent": 2.03,
+      "current_price": 0.10832,
+      "pnl_percent": 0.94,
       "reasons": [
         "Цена пробила сопротивление 0.10787",
         "Объём выше среднего (1.4×)",
@@ -63,6 +63,68 @@
         "Бычья свеча подтверждает пробой",
         "FVG поддерживает направление",
         "BTC согласуется с направлением (+0.37%)"
+      ]
+    },
+    {
+      "symbol": "XRP",
+      "tf": "15m",
+      "side": "LONG",
+      "entry": 0.9537229117152165,
+      "entry_kind": "limit",
+      "pending_fill": false,
+      "ttl_deadline": null,
+      "sl": 0.9412008264796883,
+      "effective_stop": 0.9412008264796883,
+      "tp1": 0.9624883713800862,
+      "tp2": 0.9725060395685088,
+      "tp3": 0.978767082186273,
+      "max_tp_hit": 0,
+      "rr": 1.5,
+      "probability": 76,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2026-12-01T15:00:28Z",
+      "current_price": 0.9531,
+      "pnl_percent": -0.07,
+      "reasons": [
+        "Цена пробила сопротивление 0.95260",
+        "Уровень 0.95260 тестировался 4 раз",
+        "Объём подтверждает пробой (2.0× от среднего)",
+        "Хорошее тело свечи (66%)",
+        "EMA20 > EMA50 > EMA200 — восходящая структура",
+        "RSI 53.4 — здоровая зона для лонга",
+        "Бычья свеча подтверждает пробой",
+        "London/NY overlap — пиковая ликвидность"
+      ]
+    },
+    {
+      "symbol": "BNB",
+      "tf": "15m",
+      "side": "LONG",
+      "entry": 562.5579132751227,
+      "entry_kind": "limit",
+      "pending_fill": false,
+      "ttl_deadline": null,
+      "sl": 555.4787896875229,
+      "effective_stop": 555.4787896875229,
+      "tp1": 567.5132997864425,
+      "tp2": 573.1765986565224,
+      "tp3": 576.7161604503224,
+      "max_tp_hit": 0,
+      "rr": 1.4999999999999925,
+      "probability": 74,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2026-12-01T15:00:28Z",
+      "current_price": 561.57,
+      "pnl_percent": -0.18,
+      "reasons": [
+        "Цена пробила сопротивление 562.250",
+        "Уровень 562.250 тестировался 3 раз",
+        "Объём подтверждает пробой (2.2× от среднего)",
+        "Хорошее тело свечи (58%)",
+        "EMA20 > EMA50 > EMA200 — восходящая структура",
+        "RSI 51.8 — здоровая зона для лонга",
+        "Бычья свеча подтверждает пробой",
+        "BTC согласуется с направлением (+0.93%)"
       ]
     }
   ],
