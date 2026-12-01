@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:14:04Z",
+  "generated_at": "2026-12-01T11:19:04Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,7 +21,7 @@
       "probability": 80,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-01T09:15:15Z",
-      "current_price": 98.48,
+      "current_price": 98.51,
       "pnl_percent": null,
       "reasons": [
         "Цена пробила сопротивление 97.4200",
@@ -32,37 +32,6 @@
         "Бычья свеча подтверждает пробой",
         "FVG поддерживает направление",
         "BTC согласуется с направлением (+0.48%)"
-      ]
-    },
-    {
-      "symbol": "AVAX",
-      "tf": "15m",
-      "side": "LONG",
-      "entry": 6.629602886681093,
-      "entry_kind": "limit",
-      "pending_fill": false,
-      "ttl_deadline": null,
-      "sl": 6.563306857814283,
-      "effective_stop": 6.649491695341136,
-      "tp1": 6.676010106887861,
-      "tp2": 6.729046929981309,
-      "tp3": 6.7621949444147145,
-      "max_tp_hit": 1,
-      "rr": 1.5000000000000067,
-      "probability": 73,
-      "setup_type": "Pullback / Structure reaction",
-      "open_time": "2026-12-01T09:15:16Z",
-      "current_price": 6.655,
-      "pnl_percent": 0.38,
-      "reasons": [
-        "Цена пробила сопротивление 6.6330",
-        "Объём подтверждает пробой (1.7× от среднего)",
-        "EMA20 > EMA50 > EMA200 — восходящая структура",
-        "RSI 55.7 — здоровая зона для лонга",
-        "Бычья свеча подтверждает пробой",
-        "FVG поддерживает, но есть встречный FVG в зоне риска",
-        "BTC согласуется с направлением (+0.48%)",
-        "Активная торговая сессия"
       ]
     },
     {
@@ -83,7 +52,7 @@
       "probability": 74,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-01T09:30:08Z",
-      "current_price": 3.295,
+      "current_price": 3.282,
       "pnl_percent": null,
       "reasons": [
         "Цена пробила сопротивление 3.2890",
@@ -114,7 +83,7 @@
       "probability": 75,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-01T09:36:13Z",
-      "current_price": 1.005,
+      "current_price": 1.008,
       "pnl_percent": null,
       "reasons": [
         "Цена пробила сопротивление 0.97900",
@@ -126,9 +95,55 @@
         "Бычья свеча подтверждает пробой",
         "FVG поддерживает направление"
       ]
+    },
+    {
+      "symbol": "ENA",
+      "tf": "15m",
+      "side": "LONG",
+      "entry": 0.10731630750216421,
+      "entry_kind": "pending",
+      "pending_fill": true,
+      "ttl_deadline": "2026-12-01T15:15:00Z",
+      "sl": 0.10570301591707454,
+      "effective_stop": 0.10570301591707454,
+      "tp1": 0.10844561161172699,
+      "tp2": 0.10973624487979872,
+      "tp3": 0.11054289067234356,
+      "max_tp_hit": 0,
+      "rr": 1.4999999999999982,
+      "probability": 76,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2026-12-01T11:16:13Z",
+      "current_price": 0.10947,
+      "pnl_percent": null,
+      "reasons": [
+        "Цена пробила сопротивление 0.10787",
+        "Объём выше среднего (1.4×)",
+        "Сильное тело свечи (91%)",
+        "EMA20 > EMA50 > EMA200 — восходящая структура",
+        "RSI 68.0 — здоровая зона для лонга",
+        "Бычья свеча подтверждает пробой",
+        "FVG поддерживает направление",
+        "BTC согласуется с направлением (+0.37%)"
+      ]
     }
   ],
   "history": [
+    {
+      "symbol": "AVAX",
+      "tf": "15m",
+      "side": "LONG",
+      "result": "BE",
+      "status": "be",
+      "entry_kind": "limit",
+      "pnl_percent": 0.42,
+      "r_multiple": 0.42,
+      "setup_type": "Pullback / Structure reaction",
+      "max_tp_hit": 1,
+      "open_time": "2026-12-01T09:15:16Z",
+      "close_time": "2026-12-01T11:15:59Z",
+      "rr": 1.5000000000000067
+    },
     {
       "symbol": "HBAR",
       "tf": "15m",
@@ -3113,56 +3128,41 @@
       "open_time": "2026-09-25T15:00:31Z",
       "close_time": "2026-09-25T21:18:23Z",
       "rr": 1.5
-    },
-    {
-      "symbol": "LINK",
-      "tf": "15m",
-      "side": "LONG",
-      "result": "BE",
-      "status": "be",
-      "entry_kind": "limit",
-      "pnl_percent": 0.78,
-      "r_multiple": 0.78,
-      "setup_type": "Pullback / Structure reaction",
-      "max_tp_hit": 2,
-      "open_time": "2026-09-25T12:15:32Z",
-      "close_time": "2026-09-25T13:47:23Z",
-      "rr": 1.5000000000000024
     }
   ],
   "stats": {
     "all": {
-      "total": 1118,
+      "total": 1119,
       "tp": 171,
       "sl": 478,
-      "be": 469,
+      "be": 470,
       "winrate": 15.3,
-      "effective_winrate": 57.2,
-      "sum_pnl": -5.36,
-      "r_result": 10.31,
-      "deposit_result": 1.03
+      "effective_winrate": 57.3,
+      "sum_pnl": -4.94,
+      "r_result": 10.73,
+      "deposit_result": 1.07
     },
     "today": {
-      "total": 2,
+      "total": 3,
       "tp": 0,
       "sl": 2,
-      "be": 0,
+      "be": 1,
       "winrate": 0.0,
-      "effective_winrate": 0.0,
-      "sum_pnl": -3.77,
-      "r_result": -2.0,
-      "deposit_result": -0.2
+      "effective_winrate": 33.3,
+      "sum_pnl": -3.35,
+      "r_result": -1.58,
+      "deposit_result": -0.16
     },
     "week": {
-      "total": 32,
+      "total": 33,
       "tp": 4,
       "sl": 9,
-      "be": 19,
-      "winrate": 12.5,
-      "effective_winrate": 71.9,
-      "sum_pnl": 6.48,
-      "r_result": 5.18,
-      "deposit_result": 0.52
+      "be": 20,
+      "winrate": 12.1,
+      "effective_winrate": 72.7,
+      "sum_pnl": 6.9,
+      "r_result": 5.6,
+      "deposit_result": 0.56
     }
   },
   "symbols_30d": [
@@ -3173,8 +3173,8 @@
     },
     {
       "symbol": "AVAX",
-      "r": 3.84,
-      "n": 6
+      "r": 4.26,
+      "n": 7
     },
     {
       "symbol": "SUI",
