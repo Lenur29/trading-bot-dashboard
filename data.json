@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:39:04Z",
+  "generated_at": "2026-12-02T16:44:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 77,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-02T14:30:43Z",
-      "current_price": 0.04991,
-      "pnl_percent": 1.62,
+      "current_price": 0.05018,
+      "pnl_percent": 1.08,
       "reasons": [
         "Цена пробила поддержку 0.05058",
         "Уровень 0.05058 тестировался 3 раз",
@@ -32,37 +32,6 @@
         "4h согласен с направлением",
         "FVG поддерживает направление",
         "BTC согласуется с направлением (-0.75%)"
-      ]
-    },
-    {
-      "symbol": "AVAX",
-      "tf": "15m",
-      "side": "SHORT",
-      "entry": 6.498873292868951,
-      "entry_kind": "limit",
-      "pending_fill": false,
-      "ttl_deadline": null,
-      "sl": 6.563862025797641,
-      "effective_stop": 6.479376672990344,
-      "tp1": 6.4533811798188685,
-      "tp2": 6.401390193475916,
-      "tp3": 6.368895827011571,
-      "max_tp_hit": 1,
-      "rr": 1.4999999999999958,
-      "probability": 75,
-      "setup_type": "Pullback / Structure reaction",
-      "open_time": "2026-12-02T15:15:22Z",
-      "current_price": 6.462,
-      "pnl_percent": 0.57,
-      "reasons": [
-        "Цена пробила поддержку 6.4660",
-        "Объём выше среднего (1.4×)",
-        "Сильное тело свечи (97%)",
-        "EMA20 < EMA50 < EMA200 — нисходящая структура",
-        "RSI 41.0 — здоровая зона для шорта",
-        "Медвежья свеча подтверждает пробой",
-        "4h согласен с направлением",
-        "London/NY overlap — пиковая ликвидность"
       ]
     },
     {
@@ -83,8 +52,8 @@
       "probability": 80,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-02T15:45:16Z",
-      "current_price": 0.9337,
-      "pnl_percent": 0.47,
+      "current_price": 0.9368,
+      "pnl_percent": 0.14,
       "reasons": [
         "Цена пробила поддержку 0.93350",
         "Объём выше среднего (1.4×)",
@@ -98,6 +67,21 @@
     }
   ],
   "history": [
+    {
+      "symbol": "AVAX",
+      "tf": "15m",
+      "side": "SHORT",
+      "result": "BE",
+      "status": "be",
+      "entry_kind": "limit",
+      "pnl_percent": 0.42,
+      "r_multiple": 0.42,
+      "setup_type": "Pullback / Structure reaction",
+      "max_tp_hit": 1,
+      "open_time": "2026-12-02T15:15:22Z",
+      "close_time": "2026-12-02T16:43:01Z",
+      "rr": 1.4999999999999958
+    },
     {
       "symbol": "LTC",
       "tf": "15m",
@@ -3082,56 +3066,41 @@
       "open_time": "2026-09-28T19:45:38Z",
       "close_time": "2026-09-29T06:33:21Z",
       "rr": 1.4999999999999984
-    },
-    {
-      "symbol": "INJ",
-      "tf": "15m",
-      "side": "SHORT",
-      "result": "BE",
-      "status": "be",
-      "entry_kind": "limit",
-      "pnl_percent": 0.96,
-      "r_multiple": 0.42,
-      "setup_type": "Pullback / Structure reaction",
-      "max_tp_hit": 1,
-      "open_time": "2026-09-28T14:30:42Z",
-      "close_time": "2026-09-28T18:36:21Z",
-      "rr": 1.5
     }
   ],
   "stats": {
     "all": {
-      "total": 1128,
+      "total": 1129,
       "tp": 171,
       "sl": 483,
-      "be": 474,
-      "winrate": 15.2,
+      "be": 475,
+      "winrate": 15.1,
       "effective_winrate": 57.2,
-      "sum_pnl": -10.97,
-      "r_result": 7.77,
-      "deposit_result": 0.78
+      "sum_pnl": -10.55,
+      "r_result": 8.19,
+      "deposit_result": 0.82
     },
     "today": {
-      "total": 5,
+      "total": 6,
       "tp": 0,
       "sl": 3,
-      "be": 2,
+      "be": 3,
       "winrate": 0.0,
-      "effective_winrate": 40.0,
-      "sum_pnl": -5.03,
-      "r_result": -2.16,
-      "deposit_result": -0.22
+      "effective_winrate": 50.0,
+      "sum_pnl": -4.61,
+      "r_result": -1.74,
+      "deposit_result": -0.17
     },
     "week": {
-      "total": 37,
+      "total": 38,
       "tp": 4,
       "sl": 13,
-      "be": 20,
-      "winrate": 10.8,
-      "effective_winrate": 64.9,
-      "sum_pnl": -1.36,
-      "r_result": 1.96,
-      "deposit_result": 0.2
+      "be": 21,
+      "winrate": 10.5,
+      "effective_winrate": 65.8,
+      "sum_pnl": -0.94,
+      "r_result": 2.38,
+      "deposit_result": 0.24
     }
   },
   "symbols_30d": [
@@ -3142,8 +3111,8 @@
     },
     {
       "symbol": "AVAX",
-      "r": 4.26,
-      "n": 7
+      "r": 4.68,
+      "n": 8
     },
     {
       "symbol": "SUI",
