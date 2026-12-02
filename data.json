@@ -1,41 +1,24 @@
 {
-  "generated_at": "2026-12-01T23:24:03Z",
+  "generated_at": "2026-12-02T07:39:01Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
-  "active": [
+  "active": [],
+  "history": [
     {
       "symbol": "XRP",
       "tf": "15m",
       "side": "LONG",
-      "entry": 0.9537229117152165,
+      "result": "SL",
+      "status": "sl",
       "entry_kind": "limit",
-      "pending_fill": false,
-      "ttl_deadline": null,
-      "sl": 0.9412008264796883,
-      "effective_stop": 0.9412008264796883,
-      "tp1": 0.9624883713800862,
-      "tp2": 0.9725060395685088,
-      "tp3": 0.978767082186273,
-      "max_tp_hit": 0,
-      "rr": 1.5,
-      "probability": 76,
+      "pnl_percent": -1.31,
+      "r_multiple": -1.0,
       "setup_type": "Pullback / Structure reaction",
+      "max_tp_hit": 0,
       "open_time": "2026-12-01T15:00:28Z",
-      "current_price": 0.9473,
-      "pnl_percent": -0.67,
-      "reasons": [
-        "Цена пробила сопротивление 0.95260",
-        "Уровень 0.95260 тестировался 4 раз",
-        "Объём подтверждает пробой (2.0× от среднего)",
-        "Хорошее тело свечи (66%)",
-        "EMA20 > EMA50 > EMA200 — восходящая структура",
-        "RSI 53.4 — здоровая зона для лонга",
-        "Бычья свеча подтверждает пробой",
-        "London/NY overlap — пиковая ликвидность"
-      ]
-    }
-  ],
-  "history": [
+      "close_time": "2026-12-02T07:35:59Z",
+      "rr": 1.5
+    },
     {
       "symbol": "GRAM",
       "tf": "15m",
@@ -3020,56 +3003,41 @@
       "open_time": "2026-09-28T14:15:38Z",
       "close_time": "2026-09-28T15:42:22Z",
       "rr": 1.5
-    },
-    {
-      "symbol": "HBAR",
-      "tf": "15m",
-      "side": "LONG",
-      "result": "BE",
-      "status": "be",
-      "entry_kind": "limit",
-      "pnl_percent": 1.18,
-      "r_multiple": 0.42,
-      "setup_type": "Pullback / Structure reaction",
-      "max_tp_hit": 1,
-      "open_time": "2026-09-28T07:15:32Z",
-      "close_time": "2026-09-28T08:34:21Z",
-      "rr": 1.4999999999999987
     }
   ],
   "stats": {
     "all": {
-      "total": 1126,
+      "total": 1127,
       "tp": 171,
-      "sl": 482,
+      "sl": 483,
       "be": 473,
       "winrate": 15.2,
-      "effective_winrate": 57.2,
-      "sum_pnl": -10.08,
-      "r_result": 8.35,
-      "deposit_result": 0.84
+      "effective_winrate": 57.1,
+      "sum_pnl": -11.39,
+      "r_result": 7.35,
+      "deposit_result": 0.74
     },
     "today": {
-      "total": 3,
+      "total": 4,
       "tp": 0,
-      "sl": 2,
+      "sl": 3,
       "be": 1,
       "winrate": 0.0,
-      "effective_winrate": 33.3,
-      "sum_pnl": -4.14,
-      "r_result": -1.58,
-      "deposit_result": -0.16
+      "effective_winrate": 25.0,
+      "sum_pnl": -5.45,
+      "r_result": -2.58,
+      "deposit_result": -0.26
     },
     "week": {
-      "total": 35,
+      "total": 36,
       "tp": 4,
-      "sl": 12,
+      "sl": 13,
       "be": 19,
-      "winrate": 11.4,
-      "effective_winrate": 65.7,
-      "sum_pnl": -0.47,
-      "r_result": 2.54,
-      "deposit_result": 0.25
+      "winrate": 11.1,
+      "effective_winrate": 63.9,
+      "sum_pnl": -1.78,
+      "r_result": 1.54,
+      "deposit_result": 0.15
     }
   },
   "symbols_30d": [
@@ -3134,11 +3102,6 @@
       "n": 4
     },
     {
-      "symbol": "XRP",
-      "r": 0.14,
-      "n": 8
-    },
-    {
       "symbol": "GRAM",
       "r": -0.38,
       "n": 5
@@ -3146,6 +3109,11 @@
     {
       "symbol": "INJ",
       "r": -0.48,
+      "n": 9
+    },
+    {
+      "symbol": "XRP",
+      "r": -0.86,
       "n": 9
     },
     {
