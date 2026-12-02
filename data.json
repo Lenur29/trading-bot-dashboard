@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:59:03Z",
+  "generated_at": "2026-12-02T15:04:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 78,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-02T14:15:34Z",
-      "current_price": 42.61,
-      "pnl_percent": -0.05,
+      "current_price": 42.56,
+      "pnl_percent": 0.06,
       "reasons": [
         "Цена пробила поддержку 42.5100",
         "Объём выше среднего (1.5×)",
@@ -52,8 +52,8 @@
       "probability": 77,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-02T14:30:43Z",
-      "current_price": 0.05056,
-      "pnl_percent": 0.34,
+      "current_price": 0.0505,
+      "pnl_percent": 0.45,
       "reasons": [
         "Цена пробила поддержку 0.05058",
         "Уровень 0.05058 тестировался 3 раз",
@@ -3141,8 +3141,8 @@
     },
     {
       "symbol": "ADA",
-      "r": 1.68,
-      "n": 4
+      "r": 1.26,
+      "n": 3
     },
     {
       "symbol": "BNB",
