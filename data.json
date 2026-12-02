@@ -1,8 +1,40 @@
 {
-  "generated_at": "2026-12-02T14:14:01Z",
+  "generated_at": "2026-12-02T14:19:06Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
-  "active": [],
+  "active": [
+    {
+      "symbol": "LTC",
+      "tf": "15m",
+      "side": "SHORT",
+      "entry": 42.58668083858208,
+      "entry_kind": "limit",
+      "pending_fill": false,
+      "ttl_deadline": null,
+      "sl": 43.0125476469679,
+      "effective_stop": 43.0125476469679,
+      "tp1": 42.28857407271201,
+      "tp2": 41.947880626003354,
+      "tp3": 41.734947221810444,
+      "max_tp_hit": 0,
+      "rr": 1.499999999999992,
+      "probability": 78,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2026-12-02T14:15:34Z",
+      "current_price": 42.58,
+      "pnl_percent": 0.02,
+      "reasons": [
+        "Цена пробила поддержку 42.5100",
+        "Объём выше среднего (1.5×)",
+        "Сильное тело свечи (76%)",
+        "EMA20 < EMA50 < EMA200 — нисходящая структура",
+        "RSI 44.8 — здоровая зона для шорта",
+        "Медвежья свеча подтверждает пробой",
+        "FVG поддерживает направление",
+        "BTC согласуется с направлением (-0.92%)"
+      ]
+    }
+  ],
   "history": [
     {
       "symbol": "XRP",
