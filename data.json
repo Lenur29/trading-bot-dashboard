@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:14:03Z",
+  "generated_at": "2026-12-02T15:19:04Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 78,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-02T14:15:34Z",
-      "current_price": 42.29,
-      "pnl_percent": 0.7,
+      "current_price": 42.26,
+      "pnl_percent": 0.77,
       "reasons": [
         "Цена пробила поддержку 42.5100",
         "Объём выше среднего (1.5×)",
@@ -52,8 +52,8 @@
       "probability": 77,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-02T14:30:43Z",
-      "current_price": 0.05016,
-      "pnl_percent": 1.12,
+      "current_price": 0.05009,
+      "pnl_percent": 1.26,
       "reasons": [
         "Цена пробила поддержку 0.05058",
         "Уровень 0.05058 тестировался 3 раз",
@@ -63,6 +63,37 @@
         "4h согласен с направлением",
         "FVG поддерживает направление",
         "BTC согласуется с направлением (-0.75%)"
+      ]
+    },
+    {
+      "symbol": "AVAX",
+      "tf": "15m",
+      "side": "SHORT",
+      "entry": 6.498873292868951,
+      "entry_kind": "pending",
+      "pending_fill": true,
+      "ttl_deadline": "2026-12-02T19:15:00Z",
+      "sl": 6.563862025797641,
+      "effective_stop": 6.563862025797641,
+      "tp1": 6.4533811798188685,
+      "tp2": 6.401390193475916,
+      "tp3": 6.368895827011571,
+      "max_tp_hit": 0,
+      "rr": 1.4999999999999958,
+      "probability": 75,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2026-12-02T15:15:22Z",
+      "current_price": 6.45,
+      "pnl_percent": null,
+      "reasons": [
+        "Цена пробила поддержку 6.4660",
+        "Объём выше среднего (1.4×)",
+        "Сильное тело свечи (97%)",
+        "EMA20 < EMA50 < EMA200 — нисходящая структура",
+        "RSI 41.0 — здоровая зона для шорта",
+        "Медвежья свеча подтверждает пробой",
+        "4h согласен с направлением",
+        "London/NY overlap — пиковая ликвидность"
       ]
     }
   ],
