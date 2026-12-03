@@ -1,8 +1,40 @@
 {
-  "generated_at": "2026-12-03T21:29:01Z",
+  "generated_at": "2026-12-03T21:34:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
-  "active": [],
+  "active": [
+    {
+      "symbol": "NEAR",
+      "tf": "15m",
+      "side": "LONG",
+      "entry": 3.362889834150205,
+      "entry_kind": "pending",
+      "pending_fill": true,
+      "ttl_deadline": "2026-12-04T01:30:00Z",
+      "sl": 3.2081266874643517,
+      "effective_stop": 3.2081266874643517,
+      "tp1": 3.4712240368303022,
+      "tp2": 3.5950345541789845,
+      "tp3": 3.6724161275219114,
+      "max_tp_hit": 0,
+      "rr": 1.5,
+      "probability": 78,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2026-12-03T21:30:11Z",
+      "current_price": 3.475,
+      "pnl_percent": null,
+      "reasons": [
+        "Цена пробила сопротивление 3.3690",
+        "Уровень 3.3690 тестировался 6 раз",
+        "Объём подтверждает пробой (2.6× от среднего)",
+        "Хорошее тело свечи (67%)",
+        "EMA20 > EMA50 > EMA200 — восходящая структура",
+        "RSI 62.2 — здоровая зона для лонга",
+        "Бычья свеча подтверждает пробой",
+        "FVG поддерживает направление"
+      ]
+    }
+  ],
   "history": [
     {
       "symbol": "GRAM",
