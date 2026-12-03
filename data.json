@@ -1,72 +1,39 @@
 {
-  "generated_at": "2026-12-03T21:19:04Z",
+  "generated_at": "2026-12-03T21:24:01Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
-  "active": [
+  "active": [],
+  "history": [
     {
       "symbol": "GRAM",
       "tf": "15m",
       "side": "SHORT",
-      "entry": 0.885,
+      "result": "BE",
+      "status": "be",
       "entry_kind": "market",
-      "pending_fill": false,
-      "ttl_deadline": null,
-      "sl": 0.9032685802792242,
-      "effective_stop": 0.8795194259162328,
-      "tp1": 0.8722119938045431,
-      "tp2": 0.8575971295811637,
-      "tp3": 0.8484628394415517,
-      "max_tp_hit": 2,
-      "rr": 1.5,
-      "probability": 74,
+      "pnl_percent": 1.61,
+      "r_multiple": 0.78,
       "setup_type": "Pullback / Structure reaction",
+      "max_tp_hit": 2,
       "open_time": "2026-12-03T16:16:10Z",
-      "current_price": 0.871,
-      "pnl_percent": 1.58,
-      "reasons": [
-        "Цена пробила поддержку 0.87600",
-        "Уровень 0.87600 тестировался 3 раз",
-        "Хорошее тело свечи (54%)",
-        "EMA20 < EMA50 < EMA200 — нисходящая структура",
-        "RSI 49.5 — здоровая зона для шорта",
-        "Медвежья свеча подтверждает пробой",
-        "4h согласен с направлением",
-        "FVG поддерживает направление"
-      ]
+      "close_time": "2026-12-03T21:20:59Z",
+      "rr": 1.5
     },
     {
       "symbol": "ADA",
       "tf": "15m",
       "side": "SHORT",
-      "entry": 0.13845397814811866,
+      "result": "SL",
+      "status": "sl",
       "entry_kind": "limit",
-      "pending_fill": false,
-      "ttl_deadline": null,
-      "sl": 0.14106380855545708,
-      "effective_stop": 0.14106380855545708,
-      "tp1": 0.13662709686298177,
-      "tp2": 0.13453923253711103,
-      "tp3": 0.13323431733344182,
-      "max_tp_hit": 0,
-      "rr": 1.5,
-      "probability": 81,
+      "pnl_percent": -1.88,
+      "r_multiple": -1.0,
       "setup_type": "Pullback / Structure reaction",
+      "max_tp_hit": 0,
       "open_time": "2026-12-03T20:31:07Z",
-      "current_price": 0.1403,
-      "pnl_percent": -1.33,
-      "reasons": [
-        "Цена пробила поддержку 0.13660",
-        "Уровень 0.13660 тестировался 4 раз",
-        "Объём подтверждает пробой (1.5× от среднего)",
-        "Сильное тело свечи (81%)",
-        "EMA20 < EMA50 < EMA200 — нисходящая структура",
-        "RSI 47.5 — здоровая зона для шорта",
-        "Медвежья свеча подтверждает пробой",
-        "4h согласен с направлением"
-      ]
-    }
-  ],
-  "history": [
+      "close_time": "2026-12-03T21:20:00Z",
+      "rr": 1.5
+    },
     {
       "symbol": "AAVE",
       "tf": "15m",
@@ -3036,71 +3003,41 @@
       "open_time": "2026-10-01T21:45:32Z",
       "close_time": "2026-10-02T06:36:23Z",
       "rr": 1.5
-    },
-    {
-      "symbol": "AAVE",
-      "tf": "15m",
-      "side": "LONG",
-      "result": "BE",
-      "status": "be",
-      "entry_kind": "limit",
-      "pnl_percent": 0.93,
-      "r_multiple": 0.42,
-      "setup_type": "Pullback / Structure reaction",
-      "max_tp_hit": 1,
-      "open_time": "2026-10-01T14:15:32Z",
-      "close_time": "2026-10-01T15:15:22Z",
-      "rr": 1.500000000000002
-    },
-    {
-      "symbol": "XRP",
-      "tf": "15m",
-      "side": "SHORT",
-      "result": "BE",
-      "status": "be",
-      "entry_kind": "limit",
-      "pnl_percent": 0.42,
-      "r_multiple": 0.42,
-      "setup_type": "Pullback / Structure reaction",
-      "max_tp_hit": 1,
-      "open_time": "2026-10-01T13:15:40Z",
-      "close_time": "2026-10-01T14:18:22Z",
-      "rr": 1.4999999999999944
     }
   ],
   "stats": {
     "all": {
-      "total": 1136,
+      "total": 1138,
       "tp": 173,
-      "sl": 486,
-      "be": 477,
+      "sl": 487,
+      "be": 478,
       "winrate": 15.2,
       "effective_winrate": 57.2,
-      "sum_pnl": -9.55,
-      "r_result": 8.95,
-      "deposit_result": 0.9
+      "sum_pnl": -9.82,
+      "r_result": 8.73,
+      "deposit_result": 0.87
     },
     "today": {
-      "total": 6,
+      "total": 8,
       "tp": 2,
-      "sl": 3,
-      "be": 1,
-      "winrate": 33.3,
+      "sl": 4,
+      "be": 2,
+      "winrate": 25.0,
       "effective_winrate": 50.0,
-      "sum_pnl": 0.49,
-      "r_result": 0.34,
-      "deposit_result": 0.03
+      "sum_pnl": 0.21,
+      "r_result": 0.12,
+      "deposit_result": 0.01
     },
     "week": {
-      "total": 35,
+      "total": 37,
       "tp": 6,
-      "sl": 12,
-      "be": 17,
-      "winrate": 17.1,
-      "effective_winrate": 65.7,
-      "sum_pnl": -0.91,
-      "r_result": 4.26,
-      "deposit_result": 0.43
+      "sl": 13,
+      "be": 18,
+      "winrate": 16.2,
+      "effective_winrate": 64.9,
+      "sum_pnl": -1.18,
+      "r_result": 4.04,
+      "deposit_result": 0.4
     }
   },
   "symbols_30d": [
@@ -3125,11 +3062,6 @@
       "n": 8
     },
     {
-      "symbol": "ADA",
-      "r": 2.72,
-      "n": 4
-    },
-    {
       "symbol": "ETH",
       "r": 2.3,
       "n": 3
@@ -3142,6 +3074,11 @@
     {
       "symbol": "DOT",
       "r": 2.08,
+      "n": 5
+    },
+    {
+      "symbol": "ADA",
+      "r": 1.72,
       "n": 5
     },
     {
@@ -3160,6 +3097,11 @@
       "n": 1
     },
     {
+      "symbol": "GRAM",
+      "r": -0.38,
+      "n": 5
+    },
+    {
       "symbol": "XRP",
       "r": -0.44,
       "n": 10
@@ -3168,11 +3110,6 @@
       "symbol": "LTC",
       "r": -0.9,
       "n": 8
-    },
-    {
-      "symbol": "GRAM",
-      "r": -1.16,
-      "n": 4
     },
     {
       "symbol": "INJ",
