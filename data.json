@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:44:03Z",
+  "generated_at": "2026-12-03T13:49:04Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -8,9 +8,9 @@
       "tf": "15m",
       "side": "SHORT",
       "entry": 88.37354608003817,
-      "entry_kind": "pending",
-      "pending_fill": true,
-      "ttl_deadline": "2026-12-03T17:30:00Z",
+      "entry_kind": "limit",
+      "pending_fill": false,
+      "ttl_deadline": null,
       "sl": 89.58853756464895,
       "effective_stop": 89.58853756464895,
       "tp1": 87.52305204081063,
@@ -21,8 +21,8 @@
       "probability": 76,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-03T13:30:12Z",
-      "current_price": 87.54,
-      "pnl_percent": null,
+      "current_price": 88.7,
+      "pnl_percent": -0.37,
       "reasons": [
         "Цена пробила поддержку 86.5900",
         "Уровень 86.5900 тестировался 4 раз",
