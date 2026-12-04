@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:59:03Z",
+  "generated_at": "2026-12-04T22:04:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 79,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-04T08:01:20Z",
-      "current_price": 0.04642,
-      "pnl_percent": 3.73,
+      "current_price": 0.04654,
+      "pnl_percent": 3.48,
       "reasons": [
         "Цена пробила поддержку 0.04925",
         "Объём подтверждает пробой (4.0× от среднего)",
@@ -52,8 +52,8 @@
       "probability": 81,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-04T15:30:27Z",
-      "current_price": 0.6044,
-      "pnl_percent": 1.87,
+      "current_price": 0.6058,
+      "pnl_percent": 1.64,
       "reasons": [
         "Цена пробила поддержку 0.63430",
         "Уровень 0.63430 тестировался 4 раз",
@@ -3081,26 +3081,26 @@
       "deposit_result": 0.96
     },
     "today": {
-      "total": 3,
-      "tp": 1,
-      "sl": 1,
-      "be": 1,
-      "winrate": 33.3,
-      "effective_winrate": 66.7,
-      "sum_pnl": -4.97,
-      "r_result": 0.88,
-      "deposit_result": 0.09
+      "total": 0,
+      "tp": 0,
+      "sl": 0,
+      "be": 0,
+      "winrate": 0.0,
+      "effective_winrate": 0.0,
+      "sum_pnl": 0,
+      "r_result": 0,
+      "deposit_result": 0.0
     },
     "week": {
-      "total": 38,
+      "total": 36,
       "tp": 7,
       "sl": 13,
-      "be": 18,
-      "winrate": 18.4,
-      "effective_winrate": 65.8,
-      "sum_pnl": -5.57,
-      "r_result": 5.5,
-      "deposit_result": 0.55
+      "be": 16,
+      "winrate": 19.4,
+      "effective_winrate": 63.9,
+      "sum_pnl": -6.67,
+      "r_result": 4.66,
+      "deposit_result": 0.47
     }
   },
   "symbols_30d": [
