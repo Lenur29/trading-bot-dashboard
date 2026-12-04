@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:59:04Z",
+  "generated_at": "2026-12-04T10:04:04Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 78,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-03T21:30:11Z",
-      "current_price": 3.244,
-      "pnl_percent": -6.32,
+      "current_price": 3.246,
+      "pnl_percent": -6.27,
       "reasons": [
         "Цена пробила сопротивление 3.3690",
         "Уровень 3.3690 тестировался 6 раз",
@@ -52,7 +52,7 @@
       "probability": 87,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-04T08:01:20Z",
-      "current_price": 88.11,
+      "current_price": 88.25,
       "pnl_percent": null,
       "reasons": [
         "Цена пробила поддержку 88.9000",
@@ -83,7 +83,7 @@
       "probability": 79,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-04T08:01:20Z",
-      "current_price": 0.04799,
+      "current_price": 0.04794,
       "pnl_percent": null,
       "reasons": [
         "Цена пробила поддержку 0.04925",
@@ -94,6 +94,37 @@
         "4h согласен с направлением",
         "Order Block поддерживает направление",
         "BTC согласуется с направлением (-0.88%)"
+      ]
+    },
+    {
+      "symbol": "DOT",
+      "tf": "15m",
+      "side": "SHORT",
+      "entry": 0.6065355379885682,
+      "entry_kind": "pending",
+      "pending_fill": true,
+      "ttl_deadline": "2026-12-04T14:00:00Z",
+      "sl": 0.6192235437787101,
+      "effective_stop": 0.6192235437787101,
+      "tp1": 0.5976539339354688,
+      "tp2": 0.5875035293033553,
+      "tp3": 0.5811595264082843,
+      "max_tp_hit": 0,
+      "rr": 1.499999999999998,
+      "probability": 80,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2026-12-04T10:00:13Z",
+      "current_price": 0.591,
+      "pnl_percent": null,
+      "reasons": [
+        "Цена пробила поддержку 0.59400",
+        "Объём выше среднего (1.3×)",
+        "Сильное тело свечи (73%)",
+        "EMA20 < EMA50 < EMA200 — нисходящая структура",
+        "RSI 29.3 — здоровая зона для шорта",
+        "Медвежья свеча подтверждает пробой",
+        "4h согласен с направлением",
+        "FVG поддерживает направление"
       ]
     }
   ],
