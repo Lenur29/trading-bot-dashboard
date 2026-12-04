@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:29:03Z",
+  "generated_at": "2026-12-04T16:34:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 79,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-04T08:01:20Z",
-      "current_price": 0.04727,
-      "pnl_percent": 1.97,
+      "current_price": 0.04718,
+      "pnl_percent": 2.16,
       "reasons": [
         "Цена пробила поддержку 0.04925",
         "Объём подтверждает пробой (4.0× от среднего)",
@@ -52,7 +52,7 @@
       "probability": 81,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-04T15:30:27Z",
-      "current_price": 0.6181,
+      "current_price": 0.6151,
       "pnl_percent": null,
       "reasons": [
         "Цена пробила поддержку 0.63430",
@@ -63,6 +63,37 @@
         "RSI 32.6 — здоровая зона для шорта",
         "Медвежья свеча подтверждает пробой",
         "4h согласен с направлением"
+      ]
+    },
+    {
+      "symbol": "GRAM",
+      "tf": "15m",
+      "side": "SHORT",
+      "entry": 0.8320586670638386,
+      "entry_kind": "pending",
+      "pending_fill": true,
+      "ttl_deadline": "2026-12-04T20:30:00Z",
+      "sl": 0.8431405799275757,
+      "effective_stop": 0.8431405799275757,
+      "tp1": 0.8243013280592225,
+      "tp2": 0.8154357977682328,
+      "tp3": 0.8098948413363642,
+      "max_tp_hit": 0,
+      "rr": 1.4999999999999978,
+      "probability": 77,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2026-12-04T16:31:10Z",
+      "current_price": 0.816,
+      "pnl_percent": null,
+      "reasons": [
+        "Цена пробила поддержку 0.82100",
+        "Сильное тело свечи (75%)",
+        "EMA20 < EMA50 < EMA200 — нисходящая структура",
+        "RSI 37.7 — здоровая зона для шорта",
+        "Медвежья свеча подтверждает пробой",
+        "4h согласен с направлением",
+        "FVG поддерживает направление",
+        "London/NY overlap — пиковая ликвидность"
       ]
     }
   ],
