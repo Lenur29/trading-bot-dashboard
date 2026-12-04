@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:44:04Z",
+  "generated_at": "2026-12-04T20:49:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 79,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-04T08:01:20Z",
-      "current_price": 0.04642,
-      "pnl_percent": 3.73,
+      "current_price": 0.04666,
+      "pnl_percent": 3.24,
       "reasons": [
         "Цена пробила поддержку 0.04925",
         "Объём подтверждает пробой (4.0× от среднего)",
@@ -52,8 +52,8 @@
       "probability": 81,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-04T15:30:27Z",
-      "current_price": 0.6078,
-      "pnl_percent": 1.32,
+      "current_price": 0.6101,
+      "pnl_percent": 0.94,
       "reasons": [
         "Цена пробила поддержку 0.63430",
         "Уровень 0.63430 тестировался 4 раз",
@@ -64,40 +64,24 @@
         "Медвежья свеча подтверждает пробой",
         "4h согласен с направлением"
       ]
-    },
+    }
+  ],
+  "history": [
     {
       "symbol": "BNB",
       "tf": "15m",
       "side": "SHORT",
-      "entry": 501.37046953556035,
-      "entry_kind": "pending",
-      "pending_fill": true,
-      "ttl_deadline": "2026-12-04T20:45:00Z",
-      "sl": 512.2329966954653,
-      "effective_stop": 512.2329966954653,
-      "tp1": 493.76670052362687,
-      "tp2": 485.0766787957029,
-      "tp3": 479.6454152157504,
-      "max_tp_hit": 0,
-      "rr": 1.5,
-      "probability": 80,
+      "result": "CANCEL",
+      "status": "cancelled",
+      "entry_kind": "cancelled",
+      "pnl_percent": 0,
+      "r_multiple": 0.0,
       "setup_type": "Pullback / Structure reaction",
+      "max_tp_hit": 0,
       "open_time": "2026-12-04T16:45:11Z",
-      "current_price": 475.74,
-      "pnl_percent": null,
-      "reasons": [
-        "Цена пробила поддержку 496.610",
-        "Сильное тело свечи (72%)",
-        "EMA20 < EMA50 < EMA200 — нисходящая структура",
-        "RSI 36.4 — здоровая зона для шорта",
-        "Медвежья свеча подтверждает пробой",
-        "4h согласен с направлением",
-        "FVG поддерживает направление",
-        "BTC согласуется с направлением (-0.98%)"
-      ]
-    }
-  ],
-  "history": [
+      "close_time": "2026-12-04T20:45:03Z",
+      "rr": 1.5
+    },
     {
       "symbol": "GRAM",
       "tf": "15m",
@@ -3081,21 +3065,6 @@
       "max_tp_hit": 0,
       "open_time": "2026-10-02T08:02:36Z",
       "close_time": "2026-10-02T14:55:23Z",
-      "rr": 1.5
-    },
-    {
-      "symbol": "GRAM",
-      "tf": "15m",
-      "side": "LONG",
-      "result": "SL",
-      "status": "sl",
-      "entry_kind": "fallback",
-      "pnl_percent": -2.49,
-      "r_multiple": -1.0,
-      "setup_type": "Pullback / Structure reaction",
-      "max_tp_hit": 0,
-      "open_time": "2026-10-01T20:30:30Z",
-      "close_time": "2026-10-02T14:55:22Z",
       "rr": 1.5
     }
   ],
