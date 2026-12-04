@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:29:04Z",
+  "generated_at": "2026-12-04T13:34:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 78,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-03T21:30:11Z",
-      "current_price": 3.31,
-      "pnl_percent": -4.42,
+      "current_price": 3.356,
+      "pnl_percent": -3.09,
       "reasons": [
         "Цена пробила сопротивление 3.3690",
         "Уровень 3.3690 тестировался 6 раз",
@@ -52,8 +52,8 @@
       "probability": 79,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-04T08:01:20Z",
-      "current_price": 0.0484,
-      "pnl_percent": -0.37,
+      "current_price": 0.04869,
+      "pnl_percent": -0.97,
       "reasons": [
         "Цена пробила поддержку 0.04925",
         "Объём подтверждает пробой (4.0× от среднего)",
@@ -64,40 +64,24 @@
         "Order Block поддерживает направление",
         "BTC согласуется с направлением (-0.88%)"
       ]
-    },
+    }
+  ],
+  "history": [
     {
       "symbol": "DOT",
       "tf": "15m",
       "side": "SHORT",
-      "entry": 0.6065355379885682,
+      "result": "BE",
+      "status": "be",
       "entry_kind": "limit",
-      "pending_fill": false,
-      "ttl_deadline": null,
-      "sl": 0.6192235437787101,
-      "effective_stop": 0.6027291362515256,
-      "tp1": 0.5976539339354688,
-      "tp2": 0.5875035293033553,
-      "tp3": 0.5811595264082843,
-      "max_tp_hit": 1,
-      "rr": 1.499999999999998,
-      "probability": 80,
+      "pnl_percent": 0.88,
+      "r_multiple": 0.42,
       "setup_type": "Pullback / Structure reaction",
+      "max_tp_hit": 1,
       "open_time": "2026-12-04T10:00:13Z",
-      "current_price": 0.5974,
-      "pnl_percent": 1.51,
-      "reasons": [
-        "Цена пробила поддержку 0.59400",
-        "Объём выше среднего (1.3×)",
-        "Сильное тело свечи (73%)",
-        "EMA20 < EMA50 < EMA200 — нисходящая структура",
-        "RSI 29.3 — здоровая зона для шорта",
-        "Медвежья свеча подтверждает пробой",
-        "4h согласен с направлением",
-        "FVG поддерживает направление"
-      ]
-    }
-  ],
-  "history": [
+      "close_time": "2026-12-04T13:31:02Z",
+      "rr": 1.499999999999998
+    },
     {
       "symbol": "AAVE",
       "tf": "15m",
@@ -3082,56 +3066,41 @@
       "open_time": "2026-10-02T08:02:37Z",
       "close_time": "2026-10-02T12:45:23Z",
       "rr": 1.5
-    },
-    {
-      "symbol": "BNB",
-      "tf": "15m",
-      "side": "LONG",
-      "result": "BE",
-      "status": "be",
-      "entry_kind": "limit",
-      "pnl_percent": 0.42,
-      "r_multiple": 0.42,
-      "setup_type": "Pullback / Structure reaction",
-      "max_tp_hit": 1,
-      "open_time": "2026-10-02T08:30:34Z",
-      "close_time": "2026-10-02T12:45:21Z",
-      "rr": 1.5
     }
   ],
   "stats": {
     "all": {
-      "total": 1139,
+      "total": 1140,
       "tp": 174,
       "sl": 487,
-      "be": 478,
+      "be": 479,
       "winrate": 15.3,
-      "effective_winrate": 57.2,
-      "sum_pnl": -8.31,
-      "r_result": 10.19,
-      "deposit_result": 1.02
+      "effective_winrate": 57.3,
+      "sum_pnl": -7.44,
+      "r_result": 10.61,
+      "deposit_result": 1.06
     },
     "today": {
-      "total": 1,
+      "total": 2,
       "tp": 1,
       "sl": 0,
-      "be": 0,
-      "winrate": 100.0,
+      "be": 1,
+      "winrate": 50.0,
       "effective_winrate": 100.0,
-      "sum_pnl": 1.51,
-      "r_result": 1.46,
-      "deposit_result": 0.15
+      "sum_pnl": 2.39,
+      "r_result": 1.88,
+      "deposit_result": 0.19
     },
     "week": {
-      "total": 36,
+      "total": 37,
       "tp": 7,
       "sl": 12,
-      "be": 17,
-      "winrate": 19.4,
-      "effective_winrate": 66.7,
-      "sum_pnl": 0.91,
-      "r_result": 6.08,
-      "deposit_result": 0.61
+      "be": 18,
+      "winrate": 18.9,
+      "effective_winrate": 67.6,
+      "sum_pnl": 1.79,
+      "r_result": 6.5,
+      "deposit_result": 0.65
     }
   },
   "symbols_30d": [
@@ -3156,6 +3125,11 @@
       "n": 8
     },
     {
+      "symbol": "DOT",
+      "r": 2.5,
+      "n": 6
+    },
+    {
       "symbol": "ETH",
       "r": 2.3,
       "n": 3
@@ -3164,11 +3138,6 @@
       "symbol": "SOL",
       "r": 2.24,
       "n": 2
-    },
-    {
-      "symbol": "DOT",
-      "r": 2.08,
-      "n": 5
     },
     {
       "symbol": "ADA",
