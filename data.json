@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:29:03Z",
+  "generated_at": "2026-12-04T15:34:04Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 78,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-03T21:30:11Z",
-      "current_price": 3.228,
-      "pnl_percent": -6.79,
+      "current_price": 3.237,
+      "pnl_percent": -6.53,
       "reasons": [
         "Цена пробила сопротивление 3.3690",
         "Уровень 3.3690 тестировался 6 раз",
@@ -52,8 +52,8 @@
       "probability": 79,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-04T08:01:20Z",
-      "current_price": 0.04749,
-      "pnl_percent": 1.51,
+      "current_price": 0.04748,
+      "pnl_percent": 1.53,
       "reasons": [
         "Цена пробила поддержку 0.04925",
         "Объём подтверждает пробой (4.0× от среднего)",
@@ -63,6 +63,37 @@
         "4h согласен с направлением",
         "Order Block поддерживает направление",
         "BTC согласуется с направлением (-0.88%)"
+      ]
+    },
+    {
+      "symbol": "SUI",
+      "tf": "15m",
+      "side": "SHORT",
+      "entry": 0.6332325643514902,
+      "entry_kind": "pending",
+      "pending_fill": true,
+      "ttl_deadline": "2026-12-04T19:30:00Z",
+      "sl": 0.6513332988493771,
+      "effective_stop": 0.6513332988493771,
+      "tp1": 0.6205620502029694,
+      "tp2": 0.60608146260466,
+      "tp3": 0.5970310953557165,
+      "max_tp_hit": 0,
+      "rr": 1.5000000000000018,
+      "probability": 81,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2026-12-04T15:30:27Z",
+      "current_price": 0.6169,
+      "pnl_percent": null,
+      "reasons": [
+        "Цена пробила поддержку 0.63430",
+        "Уровень 0.63430 тестировался 4 раз",
+        "Объём подтверждает пробой (1.7× от среднего)",
+        "Хорошее тело свечи (66%)",
+        "EMA20 < EMA50 < EMA200 — нисходящая структура",
+        "RSI 32.6 — здоровая зона для шорта",
+        "Медвежья свеча подтверждает пробой",
+        "4h согласен с направлением"
       ]
     }
   ],
