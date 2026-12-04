@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:54:04Z",
+  "generated_at": "2026-12-04T10:59:04Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 78,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-03T21:30:11Z",
-      "current_price": 3.273,
-      "pnl_percent": -5.49,
+      "current_price": 3.272,
+      "pnl_percent": -5.52,
       "reasons": [
         "Цена пробила сопротивление 3.3690",
         "Уровень 3.3690 тестировался 6 раз",
@@ -47,13 +47,13 @@
       "tp1": 89.4041264134243,
       "tp2": 88.65899470454467,
       "tp3": 88.1932873864949,
-      "max_tp_hit": 1,
+      "max_tp_hit": 2,
       "rr": 1.5000000000000033,
       "probability": 87,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-04T08:01:20Z",
-      "current_price": 88.65,
-      "pnl_percent": 1.56,
+      "current_price": 88.67,
+      "pnl_percent": 1.54,
       "reasons": [
         "Цена пробила поддержку 88.9000",
         "Уровень 88.9000 тестировался 4 раз",
@@ -83,7 +83,7 @@
       "probability": 79,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-04T08:01:20Z",
-      "current_price": 0.04818,
+      "current_price": 0.0481,
       "pnl_percent": null,
       "reasons": [
         "Цена пробила поддержку 0.04925",
@@ -114,7 +114,7 @@
       "probability": 80,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-04T10:00:13Z",
-      "current_price": 0.5967,
+      "current_price": 0.5955,
       "pnl_percent": null,
       "reasons": [
         "Цена пробила поддержку 0.59400",
@@ -3233,8 +3233,8 @@
     },
     {
       "symbol": "LTC",
-      "r": -0.9,
-      "n": 8
+      "r": -1.32,
+      "n": 7
     },
     {
       "symbol": "INJ",
