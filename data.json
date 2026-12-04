@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:39:03Z",
+  "generated_at": "2026-12-04T07:44:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 78,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-03T21:30:11Z",
-      "current_price": 3.282,
-      "pnl_percent": -5.23,
+      "current_price": 3.285,
+      "pnl_percent": -5.14,
       "reasons": [
         "Цена пробила сопротивление 3.3690",
         "Уровень 3.3690 тестировался 6 раз",
