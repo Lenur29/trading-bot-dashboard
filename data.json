@@ -1,8 +1,40 @@
 {
-  "generated_at": "2026-12-05T10:59:01Z",
+  "generated_at": "2026-12-05T11:04:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
-  "active": [],
+  "active": [
+    {
+      "symbol": "INJ",
+      "tf": "15m",
+      "side": "SHORT",
+      "entry": 4.895890169097875,
+      "entry_kind": "pending",
+      "pending_fill": true,
+      "ttl_deadline": "2026-12-05T15:00:00Z",
+      "sl": 5.006558365551793,
+      "effective_stop": 5.006558365551793,
+      "tp1": 4.818422431580132,
+      "tp2": 4.729887874416997,
+      "tp3": 4.674553776190038,
+      "max_tp_hit": 0,
+      "rr": 1.5,
+      "probability": 80,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2026-12-05T11:02:09Z",
+      "current_price": 4.744,
+      "pnl_percent": null,
+      "reasons": [
+        "Цена пробила поддержку 4.7850",
+        "Объём подтверждает пробой (2.1× от среднего)",
+        "EMA20 < EMA50 < EMA200 — нисходящая структура",
+        "RSI 33.6 — здоровая зона для шорта",
+        "Медвежья свеча подтверждает пробой",
+        "4h согласен с направлением",
+        "FVG поддерживает направление",
+        "BTC согласуется с направлением (-1.46%)"
+      ]
+    }
+  ],
   "history": [
     {
       "symbol": "SUI",
