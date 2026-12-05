@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:59:03Z",
+  "generated_at": "2026-12-05T23:04:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 80,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-05T11:02:09Z",
-      "current_price": 4.863,
-      "pnl_percent": -5.42,
+      "current_price": 4.859,
+      "pnl_percent": -5.33,
       "reasons": [
         "Цена пробила поддержку 4.7850",
         "Объём подтверждает пробой (2.1× от среднего)",
@@ -32,6 +32,37 @@
         "4h согласен с направлением",
         "FVG поддерживает направление",
         "BTC согласуется с направлением (-1.46%)"
+      ]
+    },
+    {
+      "symbol": "LTC",
+      "tf": "15m",
+      "side": "SHORT",
+      "entry": 32.46013461124707,
+      "entry_kind": "pending",
+      "pending_fill": true,
+      "ttl_deadline": "2026-12-06T03:00:00Z",
+      "sl": 33.17036882968775,
+      "effective_stop": 33.17036882968775,
+      "tp1": 31.962970658338595,
+      "tp2": 31.394783283586047,
+      "tp3": 31.039666174365706,
+      "max_tp_hit": 0,
+      "rr": 1.5,
+      "probability": 79,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2026-12-05T23:01:08Z",
+      "current_price": 32.04,
+      "pnl_percent": null,
+      "reasons": [
+        "Цена пробила поддержку 32.2900",
+        "Объём выше среднего (1.3×)",
+        "Сильное тело свечи (80%)",
+        "EMA20 < EMA50 < EMA200 — нисходящая структура",
+        "RSI 42.8 — здоровая зона для шорта",
+        "Медвежья свеча подтверждает пробой",
+        "4h согласен с направлением",
+        "FVG поддерживает, но есть встречный FVG в зоне риска"
       ]
     }
   ],
