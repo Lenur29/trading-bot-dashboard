@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:59:01Z",
+  "generated_at": "2026-12-06T22:04:01Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [],
@@ -3018,26 +3018,26 @@
       "deposit_result": 1.05
     },
     "today": {
-      "total": 2,
+      "total": 0,
       "tp": 0,
-      "sl": 2,
+      "sl": 0,
       "be": 0,
       "winrate": 0.0,
       "effective_winrate": 0.0,
-      "sum_pnl": -10.72,
-      "r_result": -2.0,
-      "deposit_result": -0.2
+      "sum_pnl": 0,
+      "r_result": 0,
+      "deposit_result": 0.0
     },
     "week": {
-      "total": 36,
-      "tp": 8,
+      "total": 32,
+      "tp": 6,
       "sl": 14,
-      "be": 14,
-      "winrate": 22.2,
-      "effective_winrate": 61.1,
-      "sum_pnl": -1.79,
-      "r_result": 4.28,
-      "deposit_result": 0.43
+      "be": 12,
+      "winrate": 18.8,
+      "effective_winrate": 56.2,
+      "sum_pnl": -5.55,
+      "r_result": 0.52,
+      "deposit_result": 0.05
     }
   },
   "symbols_30d": [
