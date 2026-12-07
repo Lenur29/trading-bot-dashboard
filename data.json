@@ -1,8 +1,40 @@
 {
-  "generated_at": "2026-12-07T12:59:01Z",
+  "generated_at": "2026-12-07T13:04:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
-  "active": [],
+  "active": [
+    {
+      "symbol": "NEAR",
+      "tf": "15m",
+      "side": "SHORT",
+      "entry": 2.8237099237081944,
+      "entry_kind": "pending",
+      "pending_fill": true,
+      "ttl_deadline": "2026-12-07T17:00:00Z",
+      "sl": 2.858606898761774,
+      "effective_stop": 2.858606898761774,
+      "tp1": 2.799282041170689,
+      "tp2": 2.771364461127825,
+      "tp3": 2.7539159736010355,
+      "max_tp_hit": 0,
+      "rr": 1.4999999999999976,
+      "probability": 75,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2026-12-07T13:00:09Z",
+      "current_price": 2.758,
+      "pnl_percent": null,
+      "reasons": [
+        "Цена пробила поддержку 2.8040",
+        "Объём подтверждает пробой (3.5× от среднего)",
+        "EMA20 < EMA50 < EMA200 — нисходящая структура",
+        "RSI 31.2 — здоровая зона для шорта",
+        "Медвежья свеча подтверждает пробой",
+        "4h согласен с направлением",
+        "FVG поддерживает направление",
+        "BTC согласуется с направлением (-1.04%)"
+      ]
+    }
+  ],
   "history": [
     {
       "symbol": "INJ",
