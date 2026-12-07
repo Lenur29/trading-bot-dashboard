@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:34:04Z",
+  "generated_at": "2026-12-07T18:39:01Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [],
@@ -3062,11 +3062,6 @@
       "n": 3
     },
     {
-      "symbol": "DOT",
-      "r": 2.5,
-      "n": 6
-    },
-    {
       "symbol": "ETH",
       "r": 2.3,
       "n": 3
@@ -3075,6 +3070,11 @@
       "symbol": "SOL",
       "r": 2.24,
       "n": 2
+    },
+    {
+      "symbol": "DOT",
+      "r": 1.72,
+      "n": 5
     },
     {
       "symbol": "ADA",
