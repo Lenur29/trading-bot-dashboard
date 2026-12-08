@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:44:03Z",
+  "generated_at": "2026-12-08T14:49:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,7 +21,7 @@
       "probability": 80,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-08T13:00:43Z",
-      "current_price": 4.997,
+      "current_price": 4.963,
       "pnl_percent": null,
       "reasons": [
         "Цена пробила поддержку 5.0400",
