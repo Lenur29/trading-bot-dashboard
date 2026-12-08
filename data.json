@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:34:03Z",
+  "generated_at": "2026-12-08T19:39:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 75,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-08T15:00:22Z",
-      "current_price": 0.04834,
-      "pnl_percent": 0.96,
+      "current_price": 0.04851,
+      "pnl_percent": 0.61,
       "reasons": [
         "Цена пробила поддержку 0.04938",
         "Объём подтверждает пробой (3.9× от среднего)",
@@ -52,8 +52,8 @@
       "probability": 75,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-08T18:15:12Z",
-      "current_price": 90.47,
-      "pnl_percent": -0.46,
+      "current_price": 90.9,
+      "pnl_percent": 0.02,
       "reasons": [
         "Цена пробила сопротивление 90.9300",
         "Уровень 90.9300 тестировался 4 раз",
