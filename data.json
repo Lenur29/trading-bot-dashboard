@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:04:03Z",
+  "generated_at": "2026-12-10T22:14:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 73,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-09T17:45:15Z",
-      "current_price": 2.64,
-      "pnl_percent": 5.07,
+      "current_price": 2.633,
+      "pnl_percent": 5.32,
       "reasons": [
         "Цена пробила поддержку 2.8660",
         "Объём подтверждает пробой (1.6× от среднего)",
@@ -32,37 +32,6 @@
         "4h согласен с направлением",
         "FVG поддерживает направление",
         "Активная торговая сессия"
-      ]
-    },
-    {
-      "symbol": "LTC",
-      "tf": "15m",
-      "side": "SHORT",
-      "entry": 35.7,
-      "entry_kind": "fallback",
-      "pending_fill": false,
-      "ttl_deadline": null,
-      "sl": 36.43648939209997,
-      "effective_stop": 36.43648939209997,
-      "tp1": 35.18445742553003,
-      "tp2": 34.59526591185005,
-      "tp3": 34.227021215800065,
-      "max_tp_hit": 0,
-      "rr": 1.4999999999999942,
-      "probability": 73,
-      "setup_type": "Pullback / Structure reaction",
-      "open_time": "2026-12-10T08:45:23Z",
-      "current_price": 36.32,
-      "pnl_percent": -1.74,
-      "reasons": [
-        "Цена пробила поддержку 36.0400",
-        "Объём подтверждает пробой (1.6× от среднего)",
-        "Сильное тело свечи (84%)",
-        "RSI 47.8 — здоровая зона для шорта",
-        "Медвежья свеча подтверждает пробой",
-        "4h согласен с направлением",
-        "FVG поддерживает, но есть встречный FVG в зоне риска",
-        "BTC согласуется с направлением (-0.93%)"
       ]
     },
     {
@@ -83,8 +52,8 @@
       "probability": 75,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-10T16:01:09Z",
-      "current_price": 0.75,
-      "pnl_percent": 0.45,
+      "current_price": 0.748,
+      "pnl_percent": 0.71,
       "reasons": [
         "Цена пробила поддержку 0.75100",
         "Объём выше среднего (1.3×)",
@@ -98,6 +67,21 @@
     }
   ],
   "history": [
+    {
+      "symbol": "LTC",
+      "tf": "15m",
+      "side": "SHORT",
+      "result": "SL",
+      "status": "sl",
+      "entry_kind": "fallback",
+      "pnl_percent": -2.06,
+      "r_multiple": -1.0,
+      "setup_type": "Pullback / Structure reaction",
+      "max_tp_hit": 0,
+      "open_time": "2026-12-10T08:45:23Z",
+      "close_time": "2026-12-10T22:08:02Z",
+      "rr": 1.4999999999999942
+    },
     {
       "symbol": "AAVE",
       "tf": "15m",
@@ -3082,56 +3066,41 @@
       "open_time": "2026-10-06T12:00:33Z",
       "close_time": "2026-10-07T06:30:23Z",
       "rr": 1.5
-    },
-    {
-      "symbol": "AVAX",
-      "tf": "15m",
-      "side": "LONG",
-      "result": "SL",
-      "status": "sl",
-      "entry_kind": "fallback",
-      "pnl_percent": -2.03,
-      "r_multiple": -1.0,
-      "setup_type": "Pullback / Structure reaction",
-      "max_tp_hit": 0,
-      "open_time": "2026-10-06T21:30:29Z",
-      "close_time": "2026-10-07T06:30:22Z",
-      "rr": 1.5
     }
   ],
   "stats": {
     "all": {
-      "total": 1152,
+      "total": 1153,
       "tp": 177,
-      "sl": 494,
+      "sl": 495,
       "be": 481,
       "winrate": 15.4,
       "effective_winrate": 57.1,
-      "sum_pnl": -17.27,
-      "r_result": 8.83,
-      "deposit_result": 0.88
+      "sum_pnl": -19.33,
+      "r_result": 7.83,
+      "deposit_result": 0.78
     },
     "today": {
-      "total": 0,
+      "total": 1,
       "tp": 0,
-      "sl": 0,
+      "sl": 1,
       "be": 0,
       "winrate": 0.0,
       "effective_winrate": 0.0,
-      "sum_pnl": 0,
-      "r_result": 0,
-      "deposit_result": 0.0
+      "sum_pnl": -2.06,
+      "r_result": -1.0,
+      "deposit_result": -0.1
     },
     "week": {
-      "total": 14,
+      "total": 15,
       "tp": 4,
-      "sl": 7,
+      "sl": 8,
       "be": 3,
-      "winrate": 28.6,
-      "effective_winrate": 50.0,
-      "sum_pnl": -7.44,
-      "r_result": 0.1,
-      "deposit_result": 0.01
+      "winrate": 26.7,
+      "effective_winrate": 46.7,
+      "sum_pnl": -9.51,
+      "r_result": -0.9,
+      "deposit_result": -0.09
     }
   },
   "symbols_30d": [
@@ -3196,14 +3165,14 @@
       "n": 5
     },
     {
-      "symbol": "LTC",
-      "r": -1.32,
-      "n": 7
-    },
-    {
       "symbol": "AAVE",
       "r": -2.08,
       "n": 7
+    },
+    {
+      "symbol": "LTC",
+      "r": -2.32,
+      "n": 8
     },
     {
       "symbol": "XRP",
