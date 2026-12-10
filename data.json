@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:59:04Z",
+  "generated_at": "2026-12-10T16:04:04Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 73,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-09T17:45:15Z",
-      "current_price": 2.688,
-      "pnl_percent": 3.34,
+      "current_price": 2.691,
+      "pnl_percent": 3.24,
       "reasons": [
         "Цена пробила поддержку 2.8660",
         "Объём подтверждает пробой (1.6× от среднего)",
@@ -52,8 +52,8 @@
       "probability": 73,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-10T08:45:23Z",
-      "current_price": 35.53,
-      "pnl_percent": 0.48,
+      "current_price": 35.56,
+      "pnl_percent": 0.39,
       "reasons": [
         "Цена пробила поддержку 36.0400",
         "Объём подтверждает пробой (1.6× от среднего)",
@@ -83,8 +83,8 @@
       "probability": 75,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-10T12:45:08Z",
-      "current_price": 92.83,
-      "pnl_percent": -0.26,
+      "current_price": 93.19,
+      "pnl_percent": 0.13,
       "reasons": [
         "Цена пробила сопротивление 94.0800",
         "Объём подтверждает пробой (2.3× от среднего)",
@@ -94,6 +94,37 @@
         "Бычья свеча подтверждает пробой",
         "FVG поддерживает направление",
         "Активная торговая сессия"
+      ]
+    },
+    {
+      "symbol": "GRAM",
+      "tf": "15m",
+      "side": "SHORT",
+      "entry": 0.7533559320352393,
+      "entry_kind": "pending",
+      "pending_fill": true,
+      "ttl_deadline": "2026-12-10T20:00:00Z",
+      "sl": 0.7656090413066742,
+      "effective_stop": 0.7656090413066742,
+      "tp1": 0.7447787555452349,
+      "tp2": 0.734976268128087,
+      "tp3": 0.7288497134923696,
+      "max_tp_hit": 0,
+      "rr": 1.5000000000000024,
+      "probability": 75,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2026-12-10T16:01:09Z",
+      "current_price": 0.743,
+      "pnl_percent": null,
+      "reasons": [
+        "Цена пробила поддержку 0.75100",
+        "Объём выше среднего (1.3×)",
+        "Хорошее тело свечи (62%)",
+        "EMA20 < EMA50 < EMA200 — нисходящая структура",
+        "RSI 28.4 — здоровая зона для шорта",
+        "Медвежья свеча подтверждает пробой",
+        "4h согласен с направлением",
+        "FVG поддерживает направление"
       ]
     }
   ],
