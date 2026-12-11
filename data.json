@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:14:04Z",
+  "generated_at": "2026-12-11T19:19:04Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 73,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-09T17:45:15Z",
-      "current_price": 2.558,
-      "pnl_percent": 8.02,
+      "current_price": 2.544,
+      "pnl_percent": 8.52,
       "reasons": [
         "Цена пробила поддержку 2.8660",
         "Объём подтверждает пробой (1.6× от среднего)",
@@ -52,8 +52,8 @@
       "probability": 76,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-11T14:21:17Z",
-      "current_price": 46823.4,
-      "pnl_percent": -0.25,
+      "current_price": 46782.9,
+      "pnl_percent": -0.17,
       "reasons": [
         "Цена пробила поддержку 46570.00",
         "Объём подтверждает пробой (1.8× от среднего)",
@@ -63,6 +63,37 @@
         "FVG поддерживает направление",
         "London/NY overlap — пиковая ликвидность",
         "Уровень 46570.00 был ретест-подтверждён до текущего пробоя"
+      ]
+    },
+    {
+      "symbol": "AAVE",
+      "tf": "15m",
+      "side": "SHORT",
+      "entry": 89.03163612625377,
+      "entry_kind": "pending",
+      "pending_fill": true,
+      "ttl_deadline": "2026-12-11T23:15:00Z",
+      "sl": 90.62095118982053,
+      "effective_stop": 90.62095118982053,
+      "tp1": 87.91911558175704,
+      "tp2": 86.64766353090363,
+      "tp3": 85.85300599912026,
+      "max_tp_hit": 0,
+      "rr": 1.5000000000000029,
+      "probability": 77,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2026-12-11T19:15:08Z",
+      "current_price": 88.26,
+      "pnl_percent": null,
+      "reasons": [
+        "Цена пробила поддержку 89.0700",
+        "Уровень 89.0700 тестировался 3 раз",
+        "Объём выше среднего (1.3×)",
+        "Сильное тело свечи (90%)",
+        "EMA20 < EMA50 < EMA200 — нисходящая структура",
+        "RSI 40.1 — здоровая зона для шорта",
+        "Медвежья свеча подтверждает пробой",
+        "FVG поддерживает направление"
       ]
     }
   ],
