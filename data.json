@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:39:03Z",
+  "generated_at": "2026-12-11T07:44:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 73,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-09T17:45:15Z",
-      "current_price": 2.569,
-      "pnl_percent": 7.62,
+      "current_price": 2.568,
+      "pnl_percent": 7.66,
       "reasons": [
         "Цена пробила поддержку 2.8660",
         "Объём подтверждает пробой (1.6× от среднего)",
@@ -3144,14 +3144,14 @@
       "n": 8
     },
     {
-      "symbol": "XRP",
-      "r": -2.74,
-      "n": 7
-    },
-    {
       "symbol": "NEAR",
       "r": -2.86,
       "n": 11
+    },
+    {
+      "symbol": "XRP",
+      "r": -3.16,
+      "n": 6
     },
     {
       "symbol": "INJ",
