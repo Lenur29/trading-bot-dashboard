@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:49:04Z",
+  "generated_at": "2026-12-14T18:54:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 82,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-14T08:31:24Z",
-      "current_price": 46669.1,
-      "pnl_percent": 0.4,
+      "current_price": 46754.5,
+      "pnl_percent": 0.22,
       "reasons": [
         "Цена пробила поддержку 47260.50",
         "Объём подтверждает пробой (2.0× от среднего)",
@@ -3106,13 +3106,8 @@
   "symbols_30d": [
     {
       "symbol": "AVAX",
-      "r": 7.1,
-      "n": 7
-    },
-    {
-      "symbol": "HBAR",
-      "r": 4.44,
-      "n": 9
+      "r": 5.64,
+      "n": 6
     },
     {
       "symbol": "SUI",
@@ -3120,9 +3115,14 @@
       "n": 3
     },
     {
+      "symbol": "HBAR",
+      "r": 4.02,
+      "n": 8
+    },
+    {
       "symbol": "BTC",
-      "r": 4.18,
-      "n": 5
+      "r": 2.72,
+      "n": 4
     },
     {
       "symbol": "ETH",
