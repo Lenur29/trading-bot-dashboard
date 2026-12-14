@@ -1,39 +1,8 @@
 {
-  "generated_at": "2026-12-14T22:44:04Z",
+  "generated_at": "2026-12-14T22:49:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
-    {
-      "symbol": "BTC",
-      "tf": "15m",
-      "side": "SHORT",
-      "entry": 46855.7,
-      "entry_kind": "fallback",
-      "pending_fill": false,
-      "ttl_deadline": null,
-      "sl": 47754.2364257754,
-      "effective_stop": 46586.139072267375,
-      "tp1": 46226.724501957215,
-      "tp2": 45507.895361336894,
-      "tp3": 45058.62714844919,
-      "max_tp_hit": 1,
-      "rr": 1.5000000000000053,
-      "probability": 82,
-      "setup_type": "Pullback / Structure reaction",
-      "open_time": "2026-12-14T08:31:24Z",
-      "current_price": 45676.7,
-      "pnl_percent": 2.52,
-      "reasons": [
-        "Цена пробила поддержку 47260.50",
-        "Объём подтверждает пробой (2.0× от среднего)",
-        "Сильное тело свечи (77%)",
-        "EMA20 < EMA50 < EMA200 — нисходящая структура",
-        "RSI 35.9 — здоровая зона для шорта",
-        "Медвежья свеча подтверждает пробой",
-        "4h согласен с направлением",
-        "Активная торговая сессия"
-      ]
-    },
     {
       "symbol": "GRAM",
       "tf": "15m",
@@ -52,8 +21,8 @@
       "probability": 78,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-14T15:18:11Z",
-      "current_price": 0.743,
-      "pnl_percent": 2.24,
+      "current_price": 0.736,
+      "pnl_percent": 3.16,
       "reasons": [
         "Цена пробила поддержку 0.76600",
         "Уровень 0.76600 тестировался 6 раз",
@@ -83,7 +52,7 @@
       "probability": 84,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-14T20:30:13Z",
-      "current_price": 6.871,
+      "current_price": 6.826,
       "pnl_percent": null,
       "reasons": [
         "Цена пробила поддержку 7.0810",
@@ -114,7 +83,7 @@
       "probability": 75,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-14T20:30:13Z",
-      "current_price": 433.76,
+      "current_price": 430.86,
       "pnl_percent": null,
       "reasons": [
         "Цена пробила поддержку 443.160",
@@ -129,6 +98,21 @@
     }
   ],
   "history": [
+    {
+      "symbol": "BTC",
+      "tf": "15m",
+      "side": "SHORT",
+      "result": "TP",
+      "status": "tp3",
+      "entry_kind": "fallback",
+      "pnl_percent": 2.8,
+      "r_multiple": 1.46,
+      "setup_type": "Pullback / Structure reaction",
+      "max_tp_hit": 3,
+      "open_time": "2026-12-14T08:31:24Z",
+      "close_time": "2026-12-14T22:48:59Z",
+      "rr": 1.5000000000000053
+    },
     {
       "symbol": "NEAR",
       "tf": "15m",
@@ -3113,56 +3097,41 @@
       "open_time": "2026-10-08T13:45:29Z",
       "close_time": "2026-10-08T17:51:21Z",
       "rr": 1.4999999999999976
-    },
-    {
-      "symbol": "DOT",
-      "tf": "15m",
-      "side": "SHORT",
-      "result": "TP",
-      "status": "tp3",
-      "entry_kind": "fallback",
-      "pnl_percent": 5.06,
-      "r_multiple": 1.46,
-      "setup_type": "Pullback / Structure reaction",
-      "max_tp_hit": 3,
-      "open_time": "2026-10-07T09:45:40Z",
-      "close_time": "2026-10-08T15:36:22Z",
-      "rr": 1.5
     }
   ],
   "stats": {
     "all": {
-      "total": 1161,
-      "tp": 178,
+      "total": 1162,
+      "tp": 179,
       "sl": 495,
       "be": 488,
-      "winrate": 15.3,
+      "winrate": 15.4,
       "effective_winrate": 57.4,
-      "sum_pnl": -4.02,
-      "r_result": 12.59,
-      "deposit_result": 1.26
+      "sum_pnl": -1.22,
+      "r_result": 14.05,
+      "deposit_result": 1.41
     },
     "today": {
-      "total": 0,
-      "tp": 0,
+      "total": 1,
+      "tp": 1,
       "sl": 0,
       "be": 0,
-      "winrate": 0.0,
-      "effective_winrate": 0.0,
-      "sum_pnl": 0,
-      "r_result": 0,
-      "deposit_result": 0.0
+      "winrate": 100.0,
+      "effective_winrate": 100.0,
+      "sum_pnl": 2.8,
+      "r_result": 1.46,
+      "deposit_result": 0.15
     },
     "week": {
-      "total": 15,
-      "tp": 1,
+      "total": 16,
+      "tp": 2,
       "sl": 5,
       "be": 9,
-      "winrate": 6.7,
-      "effective_winrate": 66.7,
-      "sum_pnl": 4.7,
-      "r_result": 0.6,
-      "deposit_result": 0.06
+      "winrate": 12.5,
+      "effective_winrate": 68.8,
+      "sum_pnl": 7.5,
+      "r_result": 2.06,
+      "deposit_result": 0.21
     }
   },
   "symbols_30d": [
@@ -3177,14 +3146,14 @@
       "n": 3
     },
     {
+      "symbol": "BTC",
+      "r": 4.18,
+      "n": 5
+    },
+    {
       "symbol": "HBAR",
       "r": 4.02,
       "n": 8
-    },
-    {
-      "symbol": "BTC",
-      "r": 2.72,
-      "n": 4
     },
     {
       "symbol": "ETH",
