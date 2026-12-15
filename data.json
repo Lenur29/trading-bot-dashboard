@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:24:04Z",
+  "generated_at": "2026-12-15T21:29:04Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 74,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-15T15:23:07Z",
-      "current_price": 45255.1,
-      "pnl_percent": 0.01,
+      "current_price": 45243.7,
+      "pnl_percent": 0.04,
       "reasons": [
         "Цена пробила поддержку 44778.70",
         "Уровень 44778.70 тестировался 3 раз",
@@ -39,9 +39,9 @@
       "tf": "15m",
       "side": "SHORT",
       "entry": 0.7188819819258262,
-      "entry_kind": "pending",
-      "pending_fill": true,
-      "ttl_deadline": "2026-12-16T01:15:00Z",
+      "entry_kind": "limit",
+      "pending_fill": false,
+      "ttl_deadline": null,
       "sl": 0.7274992550395326,
       "effective_stop": 0.7274992550395326,
       "tp1": 0.7128498907462317,
@@ -53,7 +53,7 @@
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-15T21:15:08Z",
       "current_price": 0.717,
-      "pnl_percent": null,
+      "pnl_percent": 0.26,
       "reasons": [
         "Цена пробила поддержку 0.71800",
         "Объём подтверждает пробой (1.7× от среднего)",
