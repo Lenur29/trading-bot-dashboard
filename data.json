@@ -1,8 +1,40 @@
 {
-  "generated_at": "2026-12-15T10:44:01Z",
+  "generated_at": "2026-12-15T10:49:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
-  "active": [],
+  "active": [
+    {
+      "symbol": "GRAM",
+      "tf": "15m",
+      "side": "SHORT",
+      "entry": 0.726,
+      "entry_kind": "market",
+      "pending_fill": false,
+      "ttl_deadline": null,
+      "sl": 0.7384460998851897,
+      "effective_stop": 0.7384460998851897,
+      "tp1": 0.7172877300803672,
+      "tp2": 0.7073308501722153,
+      "tp3": 0.7011078002296205,
+      "max_tp_hit": 0,
+      "rr": 1.5000000000000044,
+      "probability": 80,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2026-12-15T10:45:09Z",
+      "current_price": 0.728,
+      "pnl_percent": -0.28,
+      "reasons": [
+        "Цена пробила поддержку 0.72700",
+        "Объём подтверждает пробой (1.6× от среднего)",
+        "Сильное тело свечи (100%)",
+        "EMA20 < EMA50 < EMA200 — нисходящая структура",
+        "RSI 50.8 — здоровая зона для шорта",
+        "Медвежья свеча подтверждает пробой",
+        "4h согласен с направлением",
+        "FVG поддерживает, но есть встречный FVG в зоне риска"
+      ]
+    }
+  ],
   "history": [
     {
       "symbol": "BNB",
