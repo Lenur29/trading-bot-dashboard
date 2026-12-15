@@ -1,41 +1,24 @@
 {
-  "generated_at": "2026-12-15T12:29:03Z",
+  "generated_at": "2026-12-15T12:34:01Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
-  "active": [
+  "active": [],
+  "history": [
     {
       "symbol": "GRAM",
       "tf": "15m",
       "side": "SHORT",
-      "entry": 0.726,
+      "result": "SL",
+      "status": "sl",
       "entry_kind": "market",
-      "pending_fill": false,
-      "ttl_deadline": null,
-      "sl": 0.7384460998851897,
-      "effective_stop": 0.7384460998851897,
-      "tp1": 0.7172877300803672,
-      "tp2": 0.7073308501722153,
-      "tp3": 0.7011078002296205,
-      "max_tp_hit": 0,
-      "rr": 1.5000000000000044,
-      "probability": 80,
+      "pnl_percent": -1.71,
+      "r_multiple": -1.0,
       "setup_type": "Pullback / Structure reaction",
+      "max_tp_hit": 0,
       "open_time": "2026-12-15T10:45:09Z",
-      "current_price": 0.731,
-      "pnl_percent": -0.69,
-      "reasons": [
-        "Цена пробила поддержку 0.72700",
-        "Объём подтверждает пробой (1.6× от среднего)",
-        "Сильное тело свечи (100%)",
-        "EMA20 < EMA50 < EMA200 — нисходящая структура",
-        "RSI 50.8 — здоровая зона для шорта",
-        "Медвежья свеча подтверждает пробой",
-        "4h согласен с направлением",
-        "FVG поддерживает, но есть встречный FVG в зоне риска"
-      ]
-    }
-  ],
-  "history": [
+      "close_time": "2026-12-15T12:33:59Z",
+      "rr": 1.5000000000000044
+    },
     {
       "symbol": "BNB",
       "tf": "15m",
@@ -3020,56 +3003,41 @@
       "open_time": "2026-10-10T08:45:32Z",
       "close_time": "2026-10-10T15:12:22Z",
       "rr": 1.5
-    },
-    {
-      "symbol": "AAVE",
-      "tf": "15m",
-      "side": "SHORT",
-      "result": "SL",
-      "status": "sl",
-      "entry_kind": "fallback",
-      "pnl_percent": -5.44,
-      "r_multiple": -1.0,
-      "setup_type": "Pullback / Structure reaction",
-      "max_tp_hit": 0,
-      "open_time": "2026-10-08T15:30:31Z",
-      "close_time": "2026-10-10T08:22:23Z",
-      "rr": 1.4999999999999982
     }
   ],
   "stats": {
     "all": {
-      "total": 1163,
+      "total": 1164,
       "tp": 180,
-      "sl": 495,
+      "sl": 496,
       "be": 488,
       "winrate": 15.5,
       "effective_winrate": 57.4,
-      "sum_pnl": 2.24,
-      "r_result": 15.51,
-      "deposit_result": 1.55
+      "sum_pnl": 0.53,
+      "r_result": 14.51,
+      "deposit_result": 1.45
     },
     "today": {
-      "total": 2,
+      "total": 3,
       "tp": 2,
-      "sl": 0,
+      "sl": 1,
       "be": 0,
-      "winrate": 100.0,
-      "effective_winrate": 100.0,
-      "sum_pnl": 6.26,
-      "r_result": 2.92,
-      "deposit_result": 0.29
+      "winrate": 66.7,
+      "effective_winrate": 66.7,
+      "sum_pnl": 4.54,
+      "r_result": 1.92,
+      "deposit_result": 0.19
     },
     "week": {
-      "total": 17,
+      "total": 18,
       "tp": 3,
-      "sl": 5,
+      "sl": 6,
       "be": 9,
-      "winrate": 17.6,
-      "effective_winrate": 70.6,
-      "sum_pnl": 10.96,
-      "r_result": 3.52,
-      "deposit_result": 0.35
+      "winrate": 16.7,
+      "effective_winrate": 66.7,
+      "sum_pnl": 9.24,
+      "r_result": 2.52,
+      "deposit_result": 0.25
     }
   },
   "symbols_30d": [
@@ -3104,11 +3072,6 @@
       "n": 3
     },
     {
-      "symbol": "GRAM",
-      "r": 2.28,
-      "n": 8
-    },
-    {
       "symbol": "SOL",
       "r": 2.24,
       "n": 2
@@ -3117,6 +3080,11 @@
       "symbol": "ADA",
       "r": 1.3,
       "n": 4
+    },
+    {
+      "symbol": "GRAM",
+      "r": 1.28,
+      "n": 9
     },
     {
       "symbol": "BNB",
