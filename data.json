@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:14:03Z",
+  "generated_at": "2026-12-15T14:19:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -12,11 +12,11 @@
       "pending_fill": false,
       "ttl_deadline": null,
       "sl": 0.7447981834784461,
-      "effective_stop": 0.7447981834784461,
+      "effective_stop": 0.7242605449564662,
       "tp1": 0.7179412715650877,
       "tp2": 0.7053027247823309,
       "tp3": 0.6974036330431078,
-      "max_tp_hit": 0,
+      "max_tp_hit": 1,
       "rr": 1.4999999999999964,
       "probability": 78,
       "setup_type": "Pullback / Structure reaction",
