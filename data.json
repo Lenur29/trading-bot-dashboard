@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:44:03Z",
+  "generated_at": "2026-12-15T19:49:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 74,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-15T15:23:07Z",
-      "current_price": 45564.2,
-      "pnl_percent": -0.67,
+      "current_price": 45524.1,
+      "pnl_percent": -0.58,
       "reasons": [
         "Цена пробила поддержку 44778.70",
         "Уровень 44778.70 тестировался 3 раз",
