@@ -1,8 +1,40 @@
 {
-  "generated_at": "2026-12-17T13:44:01Z",
+  "generated_at": "2026-12-17T13:49:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
-  "active": [],
+  "active": [
+    {
+      "symbol": "NEAR",
+      "tf": "15m",
+      "side": "SHORT",
+      "entry": 2.316190701258507,
+      "entry_kind": "pending",
+      "pending_fill": true,
+      "ttl_deadline": "2026-12-17T17:45:00Z",
+      "sl": 2.3488728898084545,
+      "effective_stop": 2.3488728898084545,
+      "tp1": 2.2933131692735436,
+      "tp2": 2.2671674184335857,
+      "tp3": 2.250826324158612,
+      "max_tp_hit": 0,
+      "rr": 1.5,
+      "probability": 75,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2026-12-17T13:45:11Z",
+      "current_price": 2.304,
+      "pnl_percent": null,
+      "reasons": [
+        "Цена пробила поддержку 2.3140",
+        "Объём подтверждает пробой (1.7× от среднего)",
+        "Сильное тело свечи (73%)",
+        "RSI 42.5 — здоровая зона для шорта",
+        "Медвежья свеча подтверждает пробой",
+        "4h согласен с направлением",
+        "FVG поддерживает направление",
+        "London/NY overlap — пиковая ликвидность"
+      ]
+    }
+  ],
   "history": [
     {
       "symbol": "SUI",
