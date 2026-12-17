@@ -1,72 +1,39 @@
 {
-  "generated_at": "2026-12-17T03:19:04Z",
+  "generated_at": "2026-12-17T07:54:01Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
-  "active": [
-    {
-      "symbol": "HBAR",
-      "tf": "15m",
-      "side": "SHORT",
-      "entry": 0.04428067623893329,
-      "entry_kind": "limit",
-      "pending_fill": false,
-      "ttl_deadline": null,
-      "sl": 0.044767800819171956,
-      "effective_stop": 0.044767800819171956,
-      "tp1": 0.04393968903276622,
-      "tp2": 0.043549989368575286,
-      "tp3": 0.04330642707845595,
-      "max_tp_hit": 0,
-      "rr": 1.4999999999999953,
-      "probability": 85,
-      "setup_type": "Pullback / Structure reaction",
-      "open_time": "2026-12-16T21:15:13Z",
-      "current_price": 0.04435,
-      "pnl_percent": -0.16,
-      "reasons": [
-        "Цена пробила поддержку 0.04416",
-        "Объём подтверждает пробой (2.4× от среднего)",
-        "Сильное тело свечи (81%)",
-        "EMA20 < EMA50 < EMA200 — нисходящая структура",
-        "RSI 38.6 — здоровая зона для шорта",
-        "Медвежья свеча подтверждает пробой",
-        "4h согласен с направлением",
-        "FVG поддерживает направление"
-      ]
-    },
+  "active": [],
+  "history": [
     {
       "symbol": "SUI",
       "tf": "15m",
       "side": "SHORT",
-      "entry": 0.5231265637802142,
+      "result": "SL",
+      "status": "sl",
       "entry_kind": "limit",
-      "pending_fill": false,
-      "ttl_deadline": null,
-      "sl": 0.5311616769414412,
-      "effective_stop": 0.5311616769414412,
-      "tp1": 0.5175019845673552,
-      "tp2": 0.5110738940383736,
-      "tp3": 0.50705633745776,
-      "max_tp_hit": 0,
-      "rr": 1.5,
-      "probability": 79,
+      "pnl_percent": -1.54,
+      "r_multiple": -1.0,
       "setup_type": "Pullback / Structure reaction",
+      "max_tp_hit": 0,
       "open_time": "2026-12-16T21:15:14Z",
-      "current_price": 0.5337,
-      "pnl_percent": -2.02,
-      "reasons": [
-        "Цена пробила поддержку 0.52150",
-        "Уровень 0.52150 тестировался 3 раз",
-        "Объём подтверждает пробой (1.8× от среднего)",
-        "Сильное тело свечи (84%)",
-        "EMA20 < EMA50 < EMA200 — нисходящая структура",
-        "RSI 50.3 — здоровая зона для шорта",
-        "Медвежья свеча подтверждает пробой",
-        "4h согласен с направлением"
-      ]
-    }
-  ],
-  "history": [
+      "close_time": "2026-12-17T07:50:00Z",
+      "rr": 1.5
+    },
+    {
+      "symbol": "HBAR",
+      "tf": "15m",
+      "side": "SHORT",
+      "result": "BE",
+      "status": "be",
+      "entry_kind": "limit",
+      "pnl_percent": 0.46,
+      "r_multiple": 0.42,
+      "setup_type": "Pullback / Structure reaction",
+      "max_tp_hit": 1,
+      "open_time": "2026-12-16T21:15:13Z",
+      "close_time": "2026-12-17T07:49:59Z",
+      "rr": 1.4999999999999953
+    },
     {
       "symbol": "ENA",
       "tf": "15m",
@@ -3036,71 +3003,41 @@
       "open_time": "2026-10-15T10:30:40Z",
       "close_time": "2026-10-15T13:46:22Z",
       "rr": 1.500000000000008
-    },
-    {
-      "symbol": "GRAM",
-      "tf": "15m",
-      "side": "SHORT",
-      "result": "BE",
-      "status": "be",
-      "entry_kind": "limit",
-      "pnl_percent": 0.46,
-      "r_multiple": 0.42,
-      "setup_type": "Pullback / Structure reaction",
-      "max_tp_hit": 1,
-      "open_time": "2026-10-15T12:15:35Z",
-      "close_time": "2026-10-15T13:40:22Z",
-      "rr": 1.5
-    },
-    {
-      "symbol": "LTC",
-      "tf": "15m",
-      "side": "SHORT",
-      "result": "CANCEL",
-      "status": "cancelled",
-      "entry_kind": "cancelled",
-      "pnl_percent": 0,
-      "r_multiple": 0.0,
-      "setup_type": "Pullback / Structure reaction",
-      "max_tp_hit": 0,
-      "open_time": "2026-10-12T21:15:33Z",
-      "close_time": "2026-10-13T06:32:21Z",
-      "rr": 1.5
     }
   ],
   "stats": {
     "all": {
-      "total": 1171,
+      "total": 1173,
       "tp": 180,
-      "sl": 500,
-      "be": 491,
-      "winrate": 15.4,
+      "sl": 501,
+      "be": 492,
+      "winrate": 15.3,
       "effective_winrate": 57.3,
-      "sum_pnl": -5.51,
-      "r_result": 12.13,
-      "deposit_result": 1.21
+      "sum_pnl": -6.59,
+      "r_result": 11.55,
+      "deposit_result": 1.16
     },
     "today": {
-      "total": 0,
+      "total": 2,
       "tp": 0,
-      "sl": 0,
-      "be": 0,
+      "sl": 1,
+      "be": 1,
       "winrate": 0.0,
-      "effective_winrate": 0.0,
-      "sum_pnl": 0,
-      "r_result": 0,
-      "deposit_result": 0.0
+      "effective_winrate": 50.0,
+      "sum_pnl": -1.07,
+      "r_result": -0.58,
+      "deposit_result": -0.06
     },
     "week": {
-      "total": 21,
+      "total": 23,
       "tp": 3,
-      "sl": 7,
-      "be": 11,
-      "winrate": 14.3,
-      "effective_winrate": 66.7,
-      "sum_pnl": 10.55,
-      "r_result": 2.72,
-      "deposit_result": 0.27
+      "sl": 8,
+      "be": 12,
+      "winrate": 13.0,
+      "effective_winrate": 65.2,
+      "sum_pnl": 9.48,
+      "r_result": 2.14,
+      "deposit_result": 0.21
     }
   },
   "symbols_30d": [
@@ -3115,14 +3052,14 @@
       "n": 6
     },
     {
-      "symbol": "SUI",
-      "r": 4.38,
-      "n": 3
+      "symbol": "HBAR",
+      "r": 4.44,
+      "n": 9
     },
     {
-      "symbol": "HBAR",
-      "r": 4.02,
-      "n": 8
+      "symbol": "SUI",
+      "r": 3.38,
+      "n": 4
     },
     {
       "symbol": "GRAM",
