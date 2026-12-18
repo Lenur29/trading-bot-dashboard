@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:44:03Z",
+  "generated_at": "2026-12-18T09:49:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,7 +21,7 @@
       "probability": 74,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-18T08:30:13Z",
-      "current_price": 2.249,
+      "current_price": 2.244,
       "pnl_percent": null,
       "reasons": [
         "Цена пробила поддержку 2.2650",
@@ -32,6 +32,37 @@
         "FVG поддерживает направление",
         "⚠️ Встречный Order Block рядом",
         "BTC согласуется с направлением (-0.33%)"
+      ]
+    },
+    {
+      "symbol": "INJ",
+      "tf": "15m",
+      "side": "SHORT",
+      "entry": 4.75493885682836,
+      "entry_kind": "pending",
+      "pending_fill": true,
+      "ttl_deadline": "2026-12-18T13:45:00Z",
+      "sl": 4.802488245396644,
+      "effective_stop": 4.802488245396644,
+      "tp1": 4.721654284830562,
+      "tp2": 4.683614773975935,
+      "tp3": 4.659840079691794,
+      "max_tp_hit": 0,
+      "rr": 1.5000000000000047,
+      "probability": 78,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2026-12-18T09:45:14Z",
+      "current_price": 4.717,
+      "pnl_percent": null,
+      "reasons": [
+        "Цена пробила поддержку 4.7100",
+        "Сильное тело свечи (83%)",
+        "EMA20 < EMA50 < EMA200 — нисходящая структура",
+        "RSI 33.9 — здоровая зона для шорта",
+        "Медвежья свеча подтверждает пробой",
+        "4h согласен с направлением",
+        "FVG поддерживает направление",
+        "BTC согласуется с направлением (-0.37%)"
       ]
     }
   ],
