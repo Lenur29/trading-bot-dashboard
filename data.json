@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:09:03Z",
+  "generated_at": "2026-12-18T23:44:04Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 76,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-18T16:00:48Z",
-      "current_price": 5.993,
-      "pnl_percent": -0.32,
+      "current_price": 6.051,
+      "pnl_percent": 0.65,
       "reasons": [
         "Цена пробила сопротивление 5.9640",
         "Уровень 5.9640 тестировался 5 раз",
@@ -52,8 +52,8 @@
       "probability": 75,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-18T16:30:11Z",
-      "current_price": 7.683,
-      "pnl_percent": -0.77,
+      "current_price": 7.822,
+      "pnl_percent": 1.02,
       "reasons": [
         "Цена пробила сопротивление 7.7090",
         "Объём выше среднего (1.2×)",
@@ -3081,38 +3081,38 @@
       "deposit_result": 0.7
     },
     "today": {
-      "total": 5,
+      "total": 0,
       "tp": 0,
-      "sl": 4,
-      "be": 1,
+      "sl": 0,
+      "be": 0,
       "winrate": 0.0,
-      "effective_winrate": 20.0,
-      "sum_pnl": -4.83,
-      "r_result": -3.58,
-      "deposit_result": -0.36
+      "effective_winrate": 0.0,
+      "sum_pnl": 0,
+      "r_result": 0,
+      "deposit_result": 0.0
     },
     "week": {
-      "total": 27,
+      "total": 22,
       "tp": 3,
-      "sl": 12,
-      "be": 12,
-      "winrate": 11.1,
-      "effective_winrate": 55.6,
-      "sum_pnl": 4.44,
-      "r_result": -1.86,
-      "deposit_result": -0.19
+      "sl": 11,
+      "be": 8,
+      "winrate": 13.6,
+      "effective_winrate": 50.0,
+      "sum_pnl": 3.94,
+      "r_result": -2.9,
+      "deposit_result": -0.29
     }
   },
   "symbols_30d": [
     {
-      "symbol": "AVAX",
-      "r": 5.64,
-      "n": 6
-    },
-    {
       "symbol": "BTC",
       "r": 4.6,
       "n": 6
+    },
+    {
+      "symbol": "AVAX",
+      "r": 4.18,
+      "n": 5
     },
     {
       "symbol": "HBAR",
@@ -3150,13 +3150,13 @@
       "n": 1
     },
     {
-      "symbol": "DOT",
-      "r": 0.3,
-      "n": 5
-    },
-    {
       "symbol": "BNB",
       "r": 0.26,
+      "n": 4
+    },
+    {
+      "symbol": "DOT",
+      "r": -0.12,
       "n": 4
     },
     {
