@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:39:03Z",
+  "generated_at": "2026-12-18T14:44:04Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 78,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-18T09:45:14Z",
-      "current_price": 4.736,
-      "pnl_percent": -0.98,
+      "current_price": 4.768,
+      "pnl_percent": -1.66,
       "reasons": [
         "Цена пробила поддержку 4.7100",
         "Сильное тело свечи (83%)",
@@ -52,7 +52,7 @@
       "probability": 74,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-18T13:05:16Z",
-      "current_price": 0.7527,
+      "current_price": 0.7552,
       "pnl_percent": null,
       "reasons": [
         "Цена пробила поддержку 0.75830",
