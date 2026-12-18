@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:29:03Z",
+  "generated_at": "2026-12-18T16:34:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,7 +21,7 @@
       "probability": 76,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-18T16:00:48Z",
-      "current_price": 6.003,
+      "current_price": 5.974,
       "pnl_percent": null,
       "reasons": [
         "Цена пробила сопротивление 5.9640",
@@ -32,6 +32,37 @@
         "⚠️ RSI 70.6 — перекуплен, риск отката",
         "Бычья свеча подтверждает пробой",
         "FVG поддерживает направление"
+      ]
+    },
+    {
+      "symbol": "LINK",
+      "tf": "15m",
+      "side": "LONG",
+      "entry": 7.632962096043142,
+      "entry_kind": "pending",
+      "pending_fill": true,
+      "ttl_deadline": "2026-12-18T20:30:00Z",
+      "sl": 7.468583400764925,
+      "effective_stop": 7.468583400764925,
+      "tp1": 7.748027182737895,
+      "tp2": 7.879530138960469,
+      "tp3": 7.961719486599577,
+      "max_tp_hit": 0,
+      "rr": 1.499999999999997,
+      "probability": 75,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2026-12-18T16:30:11Z",
+      "current_price": 7.753,
+      "pnl_percent": null,
+      "reasons": [
+        "Цена пробила сопротивление 7.7090",
+        "Объём выше среднего (1.2×)",
+        "Хорошее тело свечи (66%)",
+        "EMA20 > EMA50 > EMA200 — восходящая структура",
+        "RSI 65.6 — здоровая зона для лонга",
+        "Бычья свеча подтверждает пробой",
+        "FVG поддерживает направление",
+        "BTC согласуется с направлением (+1.59%)"
       ]
     }
   ],
