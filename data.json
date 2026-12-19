@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:14:04Z",
+  "generated_at": "2026-12-19T21:19:04Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 75,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-18T16:30:11Z",
-      "current_price": 7.911,
-      "pnl_percent": 2.17,
+      "current_price": 7.898,
+      "pnl_percent": 2.0,
       "reasons": [
         "Цена пробила сопротивление 7.7090",
         "Объём выше среднего (1.2×)",
@@ -52,7 +52,7 @@
       "probability": 73,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-19T19:00:47Z",
-      "current_price": 0.13274,
+      "current_price": 0.1323,
       "pnl_percent": null,
       "reasons": [
         "Цена пробила сопротивление 0.12670",
@@ -83,7 +83,7 @@
       "probability": 75,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-19T20:45:07Z",
-      "current_price": 44.1,
+      "current_price": 44.03,
       "pnl_percent": null,
       "reasons": [
         "Цена пробила сопротивление 43.8400",
@@ -94,6 +94,37 @@
         "Бычья свеча подтверждает пробой",
         "FVG поддерживает направление",
         "Активная торговая сессия"
+      ]
+    },
+    {
+      "symbol": "GRAM",
+      "tf": "15m",
+      "side": "LONG",
+      "entry": 0.7623792255850163,
+      "entry_kind": "pending",
+      "pending_fill": true,
+      "ttl_deadline": "2026-12-20T01:15:00Z",
+      "sl": 0.7527851087132374,
+      "effective_stop": 0.7527851087132374,
+      "tp1": 0.7690951073952614,
+      "tp2": 0.7767704008926845,
+      "tp3": 0.7815674593285739,
+      "max_tp_hit": 0,
+      "rr": 1.4999999999999967,
+      "probability": 77,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2026-12-19T21:15:23Z",
+      "current_price": 0.767,
+      "pnl_percent": null,
+      "reasons": [
+        "Цена пробила сопротивление 0.76700",
+        "Объём подтверждает пробой (1.7× от среднего)",
+        "Хорошее тело свечи (57%)",
+        "EMA20 > EMA50 > EMA200 — восходящая структура",
+        "RSI 65.4 — здоровая зона для лонга",
+        "Бычья свеча подтверждает пробой",
+        "FVG поддерживает направление",
+        "BTC согласуется с направлением (+0.47%)"
       ]
     }
   ],
