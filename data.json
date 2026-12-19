@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:59:04Z",
+  "generated_at": "2026-12-19T15:59:04Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -12,17 +12,17 @@
       "pending_fill": false,
       "ttl_deadline": null,
       "sl": 5.801056002825985,
-      "effective_stop": 5.801056002825985,
+      "effective_stop": 6.075283199152204,
       "tp1": 6.15966079802181,
       "tp2": 6.328415995761022,
       "tp3": 6.433887994348029,
-      "max_tp_hit": 0,
+      "max_tp_hit": 1,
       "rr": 1.4999999999999978,
       "probability": 76,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-18T16:00:48Z",
-      "current_price": 6.125,
-      "pnl_percent": 1.88,
+      "current_price": 6.128,
+      "pnl_percent": 1.93,
       "reasons": [
         "Цена пробила сопротивление 5.9640",
         "Уровень 5.9640 тестировался 5 раз",
@@ -43,17 +43,17 @@
       "pending_fill": false,
       "ttl_deadline": null,
       "sl": 7.468583400764925,
-      "effective_stop": 7.468583400764925,
+      "effective_stop": 7.825324979770523,
       "tp1": 7.935091619464553,
       "tp2": 8.154624898852614,
       "tp3": 8.291833198470151,
-      "max_tp_hit": 0,
+      "max_tp_hit": 1,
       "rr": 1.499999999999997,
       "probability": 75,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-18T16:30:11Z",
-      "current_price": 7.995,
-      "pnl_percent": 3.25,
+      "current_price": 7.962,
+      "pnl_percent": 2.83,
       "reasons": [
         "Цена пробила сопротивление 7.7090",
         "Объём выше среднего (1.2×)",
@@ -3115,14 +3115,14 @@
       "n": 5
     },
     {
-      "symbol": "HBAR",
-      "r": 3.44,
-      "n": 10
-    },
-    {
       "symbol": "SUI",
       "r": 3.38,
       "n": 4
+    },
+    {
+      "symbol": "HBAR",
+      "r": 3.02,
+      "n": 9
     },
     {
       "symbol": "GRAM",
