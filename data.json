@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:09:01Z",
+  "generated_at": "2026-12-20T13:14:01Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [],
@@ -3042,14 +3042,14 @@
   },
   "symbols_30d": [
     {
-      "symbol": "AVAX",
+      "symbol": "BTC",
       "r": 4.6,
       "n": 6
     },
     {
-      "symbol": "BTC",
-      "r": 4.6,
-      "n": 6
+      "symbol": "AVAX",
+      "r": 3.14,
+      "n": 5
     },
     {
       "symbol": "GRAM",
