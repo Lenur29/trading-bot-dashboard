@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:14:03Z",
+  "generated_at": "2026-12-21T22:19:04Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 78,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-21T11:22:02Z",
-      "current_price": 2.171,
-      "pnl_percent": 3.08,
+      "current_price": 2.174,
+      "pnl_percent": 2.95,
       "reasons": [
         "Цена пробила поддержку 2.2510",
         "Уровень 2.2510 тестировался 3 раз",
