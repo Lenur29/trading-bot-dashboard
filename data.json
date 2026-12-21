@@ -1,8 +1,40 @@
 {
-  "generated_at": "2026-12-21T03:59:01Z",
+  "generated_at": "2026-12-21T18:14:06Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
-  "active": [],
+  "active": [
+    {
+      "symbol": "NEAR",
+      "tf": "15m",
+      "side": "SHORT",
+      "entry": 2.24,
+      "entry_kind": "fallback",
+      "pending_fill": false,
+      "ttl_deadline": null,
+      "sl": 2.298858082297788,
+      "effective_stop": 2.222342575310664,
+      "tp1": 2.1987993423915486,
+      "tp2": 2.151712876553318,
+      "tp3": 2.1222838354044242,
+      "max_tp_hit": 1,
+      "rr": 1.5,
+      "probability": 78,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2026-12-21T11:22:02Z",
+      "current_price": 2.199,
+      "pnl_percent": 1.83,
+      "reasons": [
+        "Цена пробила поддержку 2.2510",
+        "Уровень 2.2510 тестировался 3 раз",
+        "Сильное тело свечи (92%)",
+        "EMA20 < EMA50 < EMA200 — нисходящая структура",
+        "RSI 31.4 — здоровая зона для шорта",
+        "Медвежья свеча подтверждает пробой",
+        "4h согласен с направлением",
+        "FVG поддерживает направление"
+      ]
+    }
+  ],
   "history": [
     {
       "symbol": "ENA",
