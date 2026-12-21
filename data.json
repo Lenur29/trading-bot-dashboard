@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:14:06Z",
+  "generated_at": "2026-12-21T22:09:05Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -16,13 +16,13 @@
       "tp1": 2.1987993423915486,
       "tp2": 2.151712876553318,
       "tp3": 2.1222838354044242,
-      "max_tp_hit": 1,
+      "max_tp_hit": 2,
       "rr": 1.5,
       "probability": 78,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-21T11:22:02Z",
-      "current_price": 2.199,
-      "pnl_percent": 1.83,
+      "current_price": 2.173,
+      "pnl_percent": 2.99,
       "reasons": [
         "Цена пробила поддержку 2.2510",
         "Уровень 2.2510 тестировался 3 раз",
@@ -3061,15 +3061,15 @@
       "deposit_result": 0.0
     },
     "week": {
-      "total": 26,
-      "tp": 3,
+      "total": 23,
+      "tp": 2,
       "sl": 13,
-      "be": 10,
-      "winrate": 11.5,
-      "effective_winrate": 50.0,
-      "sum_pnl": 4.15,
-      "r_result": -4.06,
-      "deposit_result": -0.41
+      "be": 8,
+      "winrate": 8.7,
+      "effective_winrate": 43.5,
+      "sum_pnl": -7.48,
+      "r_result": -6.36,
+      "deposit_result": -0.64
     }
   },
   "symbols_30d": [
