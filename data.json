@@ -1,41 +1,24 @@
 {
-  "generated_at": "2026-12-22T20:54:03Z",
+  "generated_at": "2026-12-22T20:59:01Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
-  "active": [
+  "active": [],
+  "history": [
     {
       "symbol": "INJ",
       "tf": "15m",
       "side": "SHORT",
-      "entry": 4.848,
+      "result": "SL",
+      "status": "sl",
       "entry_kind": "fallback",
-      "pending_fill": false,
-      "ttl_deadline": null,
-      "sl": 5.052714408060043,
-      "effective_stop": 5.052714408060043,
-      "tp1": 4.70469991435797,
-      "tp2": 4.540928387909936,
-      "tp3": 4.4385711838799145,
-      "max_tp_hit": 0,
-      "rr": 1.5,
-      "probability": 73,
+      "pnl_percent": -4.22,
+      "r_multiple": -1.0,
       "setup_type": "Pullback / Structure reaction",
+      "max_tp_hit": 0,
       "open_time": "2026-12-22T12:01:16Z",
-      "current_price": 5.045,
-      "pnl_percent": -4.06,
-      "reasons": [
-        "Цена пробила поддержку 4.9130",
-        "Уровень 4.9130 тестировался 3 раз",
-        "Объём выше среднего (1.4×)",
-        "Сильное тело свечи (94%)",
-        "RSI 39.9 — здоровая зона для шорта",
-        "Медвежья свеча подтверждает пробой",
-        "4h согласен с направлением",
-        "FVG поддерживает направление"
-      ]
-    }
-  ],
-  "history": [
+      "close_time": "2026-12-22T20:55:59Z",
+      "rr": 1.5
+    },
     {
       "symbol": "AVAX",
       "tf": "15m",
@@ -3020,56 +3003,41 @@
       "open_time": "2026-10-21T15:15:44Z",
       "close_time": "2026-10-21T22:05:22Z",
       "rr": 1.5
-    },
-    {
-      "symbol": "DOT",
-      "tf": "15m",
-      "side": "LONG",
-      "result": "BE",
-      "status": "be",
-      "entry_kind": "fallback",
-      "pnl_percent": 1.48,
-      "r_multiple": 0.42,
-      "setup_type": "Pullback / Structure reaction",
-      "max_tp_hit": 1,
-      "open_time": "2026-10-19T15:00:38Z",
-      "close_time": "2026-10-20T15:15:21Z",
-      "rr": 1.5
     }
   ],
   "stats": {
     "all": {
-      "total": 1188,
+      "total": 1189,
       "tp": 181,
-      "sl": 511,
+      "sl": 512,
       "be": 496,
       "winrate": 15.2,
-      "effective_winrate": 57.0,
-      "sum_pnl": -18.46,
-      "r_result": 4.69,
-      "deposit_result": 0.47
+      "effective_winrate": 56.9,
+      "sum_pnl": -22.68,
+      "r_result": 3.69,
+      "deposit_result": 0.37
     },
     "today": {
-      "total": 4,
+      "total": 5,
       "tp": 1,
-      "sl": 3,
+      "sl": 4,
       "be": 0,
-      "winrate": 25.0,
-      "effective_winrate": 25.0,
-      "sum_pnl": -6.96,
-      "r_result": -1.54,
-      "deposit_result": -0.15
+      "winrate": 20.0,
+      "effective_winrate": 20.0,
+      "sum_pnl": -11.19,
+      "r_result": -2.54,
+      "deposit_result": -0.25
     },
     "week": {
-      "total": 27,
+      "total": 28,
       "tp": 3,
-      "sl": 16,
+      "sl": 17,
       "be": 8,
-      "winrate": 11.1,
-      "effective_winrate": 40.7,
-      "sum_pnl": -14.44,
-      "r_result": -7.9,
-      "deposit_result": -0.79
+      "winrate": 10.7,
+      "effective_winrate": 39.3,
+      "sum_pnl": -18.66,
+      "r_result": -8.9,
+      "deposit_result": -0.89
     }
   },
   "symbols_30d": [
@@ -3140,8 +3108,8 @@
     },
     {
       "symbol": "INJ",
-      "r": -2.32,
-      "n": 8
+      "r": -3.32,
+      "n": 9
     },
     {
       "symbol": "NEAR",
