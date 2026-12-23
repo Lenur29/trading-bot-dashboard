@@ -1,41 +1,24 @@
 {
-  "generated_at": "2026-12-23T14:29:03Z",
+  "generated_at": "2026-12-23T14:34:01Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
-  "active": [
+  "active": [],
+  "history": [
     {
       "symbol": "AVAX",
       "tf": "15m",
       "side": "SHORT",
-      "entry": 5.701,
+      "result": "TP",
+      "status": "tp3",
       "entry_kind": "market",
-      "pending_fill": false,
-      "ttl_deadline": null,
-      "sl": 5.75801,
-      "effective_stop": 5.683897,
-      "tp1": 5.661092999999999,
-      "tp2": 5.615485,
-      "tp3": 5.58698,
-      "max_tp_hit": 2,
-      "rr": 1.5,
-      "probability": 78,
+      "pnl_percent": 1.46,
+      "r_multiple": 1.46,
       "setup_type": "Pullback / Structure reaction",
+      "max_tp_hit": 3,
       "open_time": "2026-12-23T13:01:14Z",
-      "current_price": 5.612,
-      "pnl_percent": 1.56,
-      "reasons": [
-        "Цена пробила поддержку 5.6900",
-        "Объём подтверждает пробой (1.7× от среднего)",
-        "Сильное тело свечи (88%)",
-        "EMA20 < EMA50 < EMA200 — нисходящая структура",
-        "RSI 51.5 — здоровая зона для шорта",
-        "4h согласен с направлением",
-        "⚠️ Встречный FVG в зоне риска",
-        "Order Block поддерживает направление"
-      ]
-    }
-  ],
-  "history": [
+      "close_time": "2026-12-23T14:33:59Z",
+      "rr": 1.5
+    },
     {
       "symbol": "INJ",
       "tf": "15m",
@@ -3020,56 +3003,41 @@
       "open_time": "2026-10-21T20:45:43Z",
       "close_time": "2026-10-22T06:40:22Z",
       "rr": 1.500000000000017
-    },
-    {
-      "symbol": "SUI",
-      "tf": "15m",
-      "side": "LONG",
-      "result": "BE",
-      "status": "be",
-      "entry_kind": "limit",
-      "pnl_percent": 0.64,
-      "r_multiple": 0.42,
-      "setup_type": "Pullback / Structure reaction",
-      "max_tp_hit": 1,
-      "open_time": "2026-10-21T15:15:44Z",
-      "close_time": "2026-10-21T22:05:22Z",
-      "rr": 1.5
     }
   ],
   "stats": {
     "all": {
-      "total": 1189,
-      "tp": 181,
+      "total": 1190,
+      "tp": 182,
       "sl": 512,
       "be": 496,
-      "winrate": 15.2,
-      "effective_winrate": 56.9,
-      "sum_pnl": -22.68,
-      "r_result": 3.69,
-      "deposit_result": 0.37
+      "winrate": 15.3,
+      "effective_winrate": 57.0,
+      "sum_pnl": -21.22,
+      "r_result": 5.15,
+      "deposit_result": 0.52
     },
     "today": {
-      "total": 0,
-      "tp": 0,
+      "total": 1,
+      "tp": 1,
       "sl": 0,
       "be": 0,
-      "winrate": 0.0,
-      "effective_winrate": 0.0,
-      "sum_pnl": 0,
-      "r_result": 0,
-      "deposit_result": 0.0
+      "winrate": 100.0,
+      "effective_winrate": 100.0,
+      "sum_pnl": 1.46,
+      "r_result": 1.46,
+      "deposit_result": 0.15
     },
     "week": {
-      "total": 22,
-      "tp": 1,
+      "total": 23,
+      "tp": 2,
       "sl": 14,
       "be": 7,
-      "winrate": 4.5,
-      "effective_winrate": 36.4,
-      "sum_pnl": -20.53,
-      "r_result": -9.6,
-      "deposit_result": -0.96
+      "winrate": 8.7,
+      "effective_winrate": 39.1,
+      "sum_pnl": -19.07,
+      "r_result": -8.14,
+      "deposit_result": -0.81
     }
   },
   "symbols_30d": [
@@ -3094,6 +3062,11 @@
       "n": 2
     },
     {
+      "symbol": "AVAX",
+      "r": 2.14,
+      "n": 6
+    },
+    {
       "symbol": "SUI",
       "r": 1.92,
       "n": 3
@@ -3112,11 +3085,6 @@
       "symbol": "LINK",
       "r": 0.84,
       "n": 2
-    },
-    {
-      "symbol": "AVAX",
-      "r": 0.68,
-      "n": 5
     },
     {
       "symbol": "BNB",
