@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:04:01Z",
+  "generated_at": "2026-12-24T22:09:01Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [],
@@ -3093,8 +3093,8 @@
     },
     {
       "symbol": "ENA",
-      "r": -0.38,
-      "n": 5
+      "r": -0.8,
+      "n": 4
     },
     {
       "symbol": "DOT",
