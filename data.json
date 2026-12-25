@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:09:03Z",
+  "generated_at": "2026-12-25T17:14:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [],
@@ -3072,14 +3072,14 @@
       "n": 8
     },
     {
-      "symbol": "SOL",
-      "r": 1.24,
-      "n": 3
-    },
-    {
       "symbol": "ADA",
       "r": 0.88,
       "n": 3
+    },
+    {
+      "symbol": "SOL",
+      "r": 0.46,
+      "n": 2
     },
     {
       "symbol": "LINK",
@@ -3102,6 +3102,11 @@
       "n": 6
     },
     {
+      "symbol": "XRP",
+      "r": -2.58,
+      "n": 4
+    },
+    {
       "symbol": "AAVE",
       "r": -2.66,
       "n": 9
@@ -3110,11 +3115,6 @@
       "symbol": "LTC",
       "r": -2.74,
       "n": 7
-    },
-    {
-      "symbol": "XRP",
-      "r": -3.58,
-      "n": 5
     },
     {
       "symbol": "INJ",
