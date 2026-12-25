@@ -1,41 +1,24 @@
 {
-  "generated_at": "2026-12-25T15:09:03Z",
+  "generated_at": "2026-12-25T15:14:01Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
-  "active": [
+  "active": [],
+  "history": [
     {
       "symbol": "BTC",
       "tf": "15m",
       "side": "LONG",
-      "entry": 49764.99358706399,
+      "result": "SL",
+      "status": "sl",
       "entry_kind": "limit",
-      "pending_fill": false,
-      "ttl_deadline": null,
-      "sl": 49248.31025824024,
-      "effective_stop": 49248.31025824024,
-      "tp1": 50126.671917240616,
-      "tp2": 50540.01858029961,
-      "tp3": 50798.36024471148,
-      "max_tp_hit": 0,
-      "rr": 1.4999999999999962,
-      "probability": 76,
+      "pnl_percent": -1.04,
+      "r_multiple": -1.0,
       "setup_type": "Pullback / Structure reaction",
+      "max_tp_hit": 0,
       "open_time": "2026-12-25T09:50:20Z",
-      "current_price": 49328.2,
-      "pnl_percent": -0.88,
-      "reasons": [
-        "Цена пробила сопротивление 50095.00",
-        "Уровень 50095.00 тестировался 3 раз",
-        "Объём подтверждает пробой (2.1× от среднего)",
-        "EMA20 > EMA50 > EMA200 — восходящая структура",
-        "RSI 69.5 — здоровая зона для лонга",
-        "Бычья свеча подтверждает пробой",
-        "FVG поддерживает направление",
-        "Активная торговая сессия"
-      ]
-    }
-  ],
-  "history": [
+      "close_time": "2026-12-25T15:09:59Z",
+      "rr": 1.4999999999999962
+    },
     {
       "symbol": "SOL",
       "tf": "15m",
@@ -3020,64 +3003,44 @@
       "open_time": "2026-10-22T08:45:32Z",
       "close_time": "2026-10-23T06:41:21Z",
       "rr": 1.499999999999995
-    },
-    {
-      "symbol": "SUI",
-      "tf": "15m",
-      "side": "SHORT",
-      "result": "BE",
-      "status": "be",
-      "entry_kind": "fallback",
-      "pnl_percent": 0.64,
-      "r_multiple": 0.42,
-      "setup_type": "Pullback / Structure reaction",
-      "max_tp_hit": 1,
-      "open_time": "2026-10-22T15:00:43Z",
-      "close_time": "2026-10-22T21:07:22Z",
-      "rr": 1.5
     }
   ],
   "stats": {
     "all": {
-      "total": 1193,
+      "total": 1194,
       "tp": 182,
-      "sl": 515,
+      "sl": 516,
       "be": 496,
-      "winrate": 15.3,
+      "winrate": 15.2,
       "effective_winrate": 56.8,
-      "sum_pnl": -26.74,
-      "r_result": 2.15,
-      "deposit_result": 0.22
+      "sum_pnl": -27.78,
+      "r_result": 1.15,
+      "deposit_result": 0.12
     },
     "today": {
-      "total": 1,
+      "total": 2,
       "tp": 0,
-      "sl": 1,
+      "sl": 2,
       "be": 0,
       "winrate": 0.0,
       "effective_winrate": 0.0,
-      "sum_pnl": -1.0,
-      "r_result": -1.0,
-      "deposit_result": -0.1
+      "sum_pnl": -2.04,
+      "r_result": -2.0,
+      "deposit_result": -0.2
     },
     "week": {
-      "total": 19,
+      "total": 20,
       "tp": 2,
-      "sl": 13,
+      "sl": 14,
       "be": 4,
-      "winrate": 10.5,
-      "effective_winrate": 31.6,
-      "sum_pnl": -18.74,
-      "r_result": -8.4,
-      "deposit_result": -0.84
+      "winrate": 10.0,
+      "effective_winrate": 30.0,
+      "sum_pnl": -19.78,
+      "r_result": -9.4,
+      "deposit_result": -0.94
     }
   },
   "symbols_30d": [
-    {
-      "symbol": "BTC",
-      "r": 2.72,
-      "n": 4
-    },
     {
       "symbol": "AVAX",
       "r": 2.14,
@@ -3097,6 +3060,11 @@
       "symbol": "ETH",
       "r": 1.88,
       "n": 2
+    },
+    {
+      "symbol": "BTC",
+      "r": 1.72,
+      "n": 5
     },
     {
       "symbol": "HBAR",
