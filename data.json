@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:14:03Z",
+  "generated_at": "2026-12-25T17:19:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [],
@@ -3097,6 +3097,11 @@
       "n": 4
     },
     {
+      "symbol": "AAVE",
+      "r": -1.66,
+      "n": 8
+    },
+    {
       "symbol": "DOT",
       "r": -2.12,
       "n": 6
@@ -3105,11 +3110,6 @@
       "symbol": "XRP",
       "r": -2.58,
       "n": 4
-    },
-    {
-      "symbol": "AAVE",
-      "r": -2.66,
-      "n": 9
     },
     {
       "symbol": "LTC",
