@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:24:01Z",
+  "generated_at": "2026-12-27T12:29:01Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [],
@@ -3052,11 +3052,6 @@
       "n": 10
     },
     {
-      "symbol": "HBAR",
-      "r": 1.98,
-      "n": 9
-    },
-    {
       "symbol": "SUI",
       "r": 1.92,
       "n": 3
@@ -3070,6 +3065,11 @@
       "symbol": "BTC",
       "r": 1.72,
       "n": 5
+    },
+    {
+      "symbol": "HBAR",
+      "r": 1.56,
+      "n": 8
     },
     {
       "symbol": "ADA",
