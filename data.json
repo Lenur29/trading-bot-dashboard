@@ -1,103 +1,54 @@
 {
-  "generated_at": "2026-12-27T00:34:04Z",
+  "generated_at": "2026-12-27T10:14:01Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
-  "active": [
+  "active": [],
+  "history": [
     {
       "symbol": "DOT",
       "tf": "15m",
       "side": "SHORT",
-      "entry": 0.5401793684271514,
+      "result": "BE",
+      "status": "be",
       "entry_kind": "limit",
-      "pending_fill": false,
-      "ttl_deadline": null,
-      "sl": 0.5455811621114229,
-      "effective_stop": 0.5455811621114229,
-      "tp1": 0.5363981128481614,
-      "tp2": 0.5320766779007442,
-      "tp3": 0.5293757810586084,
-      "max_tp_hit": 0,
-      "rr": 1.5000000000000102,
-      "probability": 73,
+      "pnl_percent": 0.42,
+      "r_multiple": 0.42,
       "setup_type": "Pullback / Structure reaction",
+      "max_tp_hit": 1,
       "open_time": "2026-12-26T21:15:07Z",
-      "current_price": 0.5386,
-      "pnl_percent": 0.29,
-      "reasons": [
-        "Цена пробила поддержку 0.53930",
-        "Объём подтверждает пробой (2.9× от среднего)",
-        "EMA20 < EMA50 < EMA200 — нисходящая структура",
-        "RSI 43.9 — здоровая зона для шорта",
-        "4h согласен с направлением",
-        "FVG поддерживает направление",
-        "⚠️ Встречный Order Block рядом",
-        "Активная торговая сессия"
-      ]
-    },
-    {
-      "symbol": "HBAR",
-      "tf": "15m",
-      "side": "SHORT",
-      "entry": 0.046623036985531316,
-      "entry_kind": "limit",
-      "pending_fill": false,
-      "ttl_deadline": null,
-      "sl": 0.04708926735538663,
-      "effective_stop": 0.04708926735538663,
-      "tp1": 0.0462966757266326,
-      "tp2": 0.04592369143074835,
-      "tp3": 0.045690576245820694,
-      "max_tp_hit": 0,
-      "rr": 1.499999999999994,
-      "probability": 75,
-      "setup_type": "Pullback / Structure reaction",
-      "open_time": "2026-12-26T21:30:26Z",
-      "current_price": 0.04629,
-      "pnl_percent": 0.71,
-      "reasons": [
-        "Цена пробила поддержку 0.04650",
-        "Объём подтверждает пробой (1.5× от среднего)",
-        "Сильное тело свечи (74%)",
-        "EMA20 < EMA50 < EMA200 — нисходящая структура",
-        "RSI 35.8 — здоровая зона для шорта",
-        "Медвежья свеча подтверждает пробой",
-        "BTC согласуется с направлением (-0.47%)",
-        "Активная торговая сессия"
-      ]
+      "close_time": "2026-12-27T08:45:01Z",
+      "rr": 1.5000000000000102
     },
     {
       "symbol": "SOL",
       "tf": "15m",
       "side": "SHORT",
-      "entry": 60.148832362660094,
-      "entry_kind": "pending",
-      "pending_fill": true,
-      "ttl_deadline": "2026-12-27T01:30:00Z",
-      "sl": 60.7503206862867,
-      "effective_stop": 60.7503206862867,
-      "tp1": 59.727790536121475,
-      "tp2": 59.24659987722019,
-      "tp3": 58.945855715406886,
-      "max_tp_hit": 0,
-      "rr": 1.500000000000005,
-      "probability": 81,
+      "result": "BE",
+      "status": "be",
+      "entry_kind": "fallback",
+      "pnl_percent": 0.44,
+      "r_multiple": 0.42,
       "setup_type": "Pullback / Structure reaction",
+      "max_tp_hit": 1,
       "open_time": "2026-12-26T21:31:35Z",
-      "current_price": 60.02,
-      "pnl_percent": null,
-      "reasons": [
-        "Цена пробила поддержку 60.0800",
-        "Объём подтверждает пробой (3.6× от среднего)",
-        "Сильное тело свечи (76%)",
-        "EMA20 < EMA50 < EMA200 — нисходящая структура",
-        "RSI 34.3 — здоровая зона для шорта",
-        "Медвежья свеча подтверждает пробой",
-        "FVG поддерживает направление",
-        "BTC согласуется с направлением (-0.47%)"
-      ]
-    }
-  ],
-  "history": [
+      "close_time": "2026-12-27T08:45:01Z",
+      "rr": 1.500000000000005
+    },
+    {
+      "symbol": "HBAR",
+      "tf": "15m",
+      "side": "SHORT",
+      "result": "BE",
+      "status": "be",
+      "entry_kind": "limit",
+      "pnl_percent": 0.42,
+      "r_multiple": 0.42,
+      "setup_type": "Pullback / Structure reaction",
+      "max_tp_hit": 1,
+      "open_time": "2026-12-26T21:30:26Z",
+      "close_time": "2026-12-27T08:45:00Z",
+      "rr": 1.499999999999994
+    },
     {
       "symbol": "BTC",
       "tf": "15m",
@@ -3052,86 +3003,41 @@
       "open_time": "2026-10-24T21:45:35Z",
       "close_time": "2026-10-25T10:23:22Z",
       "rr": 1.500000000000004
-    },
-    {
-      "symbol": "BNB",
-      "tf": "15m",
-      "side": "LONG",
-      "result": "SL",
-      "status": "sl",
-      "entry_kind": "limit",
-      "pnl_percent": -1.0,
-      "r_multiple": -1.0,
-      "setup_type": "Pullback / Structure reaction",
-      "max_tp_hit": 0,
-      "open_time": "2026-10-23T14:45:35Z",
-      "close_time": "2026-10-23T22:32:22Z",
-      "rr": 1.5
-    },
-    {
-      "symbol": "DOT",
-      "tf": "15m",
-      "side": "LONG",
-      "result": "SL",
-      "status": "sl",
-      "entry_kind": "limit",
-      "pnl_percent": -1.41,
-      "r_multiple": -1.0,
-      "setup_type": "Pullback / Structure reaction",
-      "max_tp_hit": 0,
-      "open_time": "2026-10-23T12:31:02Z",
-      "close_time": "2026-10-23T13:16:22Z",
-      "rr": 1.5000000000000044
-    },
-    {
-      "symbol": "HBAR",
-      "tf": "15m",
-      "side": "SHORT",
-      "result": "BE",
-      "status": "be",
-      "entry_kind": "fallback",
-      "pnl_percent": 1.24,
-      "r_multiple": 0.78,
-      "setup_type": "Trend continuation",
-      "max_tp_hit": 2,
-      "open_time": "2026-10-22T08:45:32Z",
-      "close_time": "2026-10-23T06:41:21Z",
-      "rr": 1.499999999999995
     }
   ],
   "stats": {
     "all": {
-      "total": 1194,
+      "total": 1197,
       "tp": 182,
       "sl": 516,
-      "be": 496,
+      "be": 499,
       "winrate": 15.2,
-      "effective_winrate": 56.8,
-      "sum_pnl": -27.78,
-      "r_result": 1.15,
-      "deposit_result": 0.12
+      "effective_winrate": 56.9,
+      "sum_pnl": -26.49,
+      "r_result": 2.41,
+      "deposit_result": 0.24
     },
     "today": {
-      "total": 0,
+      "total": 3,
       "tp": 0,
       "sl": 0,
-      "be": 0,
+      "be": 3,
       "winrate": 0.0,
-      "effective_winrate": 0.0,
-      "sum_pnl": 0,
-      "r_result": 0,
-      "deposit_result": 0.0
+      "effective_winrate": 100.0,
+      "sum_pnl": 1.28,
+      "r_result": 1.26,
+      "deposit_result": 0.13
     },
     "week": {
-      "total": 13,
+      "total": 16,
       "tp": 2,
       "sl": 9,
-      "be": 2,
-      "winrate": 15.4,
-      "effective_winrate": 30.8,
-      "sum_pnl": -15.42,
-      "r_result": -5.24,
-      "deposit_result": -0.52
+      "be": 5,
+      "winrate": 12.5,
+      "effective_winrate": 43.8,
+      "sum_pnl": -14.14,
+      "r_result": -3.98,
+      "deposit_result": -0.4
     }
   },
   "symbols_30d": [
@@ -3144,6 +3050,11 @@
       "symbol": "GRAM",
       "r": 2.06,
       "n": 10
+    },
+    {
+      "symbol": "HBAR",
+      "r": 1.98,
+      "n": 9
     },
     {
       "symbol": "SUI",
@@ -3161,19 +3072,14 @@
       "n": 5
     },
     {
-      "symbol": "HBAR",
-      "r": 1.56,
-      "n": 8
-    },
-    {
       "symbol": "ADA",
       "r": 0.88,
       "n": 3
     },
     {
       "symbol": "SOL",
-      "r": 0.46,
-      "n": 2
+      "r": 0.88,
+      "n": 3
     },
     {
       "symbol": "LINK",
@@ -3202,8 +3108,8 @@
     },
     {
       "symbol": "DOT",
-      "r": -2.12,
-      "n": 6
+      "r": -1.7,
+      "n": 7
     },
     {
       "symbol": "NEAR",
