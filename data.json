@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:39:03Z",
+  "generated_at": "2026-12-28T13:44:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [],
@@ -3057,11 +3057,6 @@
       "n": 3
     },
     {
-      "symbol": "ETH",
-      "r": 1.88,
-      "n": 2
-    },
-    {
       "symbol": "HBAR",
       "r": 1.56,
       "n": 8
@@ -3080,6 +3075,11 @@
       "symbol": "SOL",
       "r": 0.88,
       "n": 3
+    },
+    {
+      "symbol": "ETH",
+      "r": 0.42,
+      "n": 1
     },
     {
       "symbol": "LINK",
