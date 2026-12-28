@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:04:05Z",
+  "generated_at": "2026-12-28T18:09:06Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -52,7 +52,7 @@
       "probability": 76,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-28T15:45:14Z",
-      "current_price": 0.5455,
+      "current_price": 0.5461,
       "pnl_percent": null,
       "reasons": [
         "Цена пробила поддержку 0.54640",
@@ -70,9 +70,9 @@
       "tf": "15m",
       "side": "SHORT",
       "entry": 2.1243820555384345,
-      "entry_kind": "pending",
-      "pending_fill": true,
-      "ttl_deadline": "2026-12-28T21:45:00Z",
+      "entry_kind": "limit",
+      "pending_fill": false,
+      "ttl_deadline": null,
       "sl": 2.16554519084797,
       "effective_stop": 2.16554519084797,
       "tp1": 2.0955678608217596,
@@ -83,8 +83,8 @@
       "probability": 78,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-28T17:45:06Z",
-      "current_price": 2.118,
-      "pnl_percent": null,
+      "current_price": 2.123,
+      "pnl_percent": 0.07,
       "reasons": [
         "Цена пробила поддержку 2.1180",
         "Объём подтверждает пробой (1.6× от среднего)",
