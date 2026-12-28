@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:59:04Z",
+  "generated_at": "2026-12-28T20:04:05Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 83,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-28T14:30:12Z",
-      "current_price": 92.1,
-      "pnl_percent": -0.2,
+      "current_price": 92.49,
+      "pnl_percent": -0.62,
       "reasons": [
         "Цена пробила поддержку 91.5600",
         "Уровень 91.5600 тестировался 3 раз",
@@ -32,37 +32,6 @@
         "RSI 46.8 — здоровая зона для шорта",
         "Медвежья свеча подтверждает пробой",
         "⚠️ Встречный FVG в зоне риска"
-      ]
-    },
-    {
-      "symbol": "SUI",
-      "tf": "15m",
-      "side": "SHORT",
-      "entry": 0.5486034218848095,
-      "entry_kind": "limit",
-      "pending_fill": false,
-      "ttl_deadline": null,
-      "sl": 0.5542765164576032,
-      "effective_stop": 0.5469014935129713,
-      "tp1": 0.5446322556838539,
-      "tp2": 0.5400937800256189,
-      "tp3": 0.537257232739222,
-      "max_tp_hit": 1,
-      "rr": 1.4999999999999931,
-      "probability": 76,
-      "setup_type": "Pullback / Structure reaction",
-      "open_time": "2026-12-28T15:45:14Z",
-      "current_price": 0.545,
-      "pnl_percent": 0.66,
-      "reasons": [
-        "Цена пробила поддержку 0.54640",
-        "Уровень 0.54640 тестировался 3 раз",
-        "Сильное тело свечи (75%)",
-        "EMA20 < EMA50 < EMA200 — нисходящая структура",
-        "RSI 43.7 — здоровая зона для шорта",
-        "Медвежья свеча подтверждает пробой",
-        "4h согласен с направлением",
-        "FVG поддерживает направление"
       ]
     },
     {
@@ -83,8 +52,8 @@
       "probability": 78,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-28T17:45:06Z",
-      "current_price": 2.125,
-      "pnl_percent": -0.03,
+      "current_price": 2.134,
+      "pnl_percent": -0.45,
       "reasons": [
         "Цена пробила поддержку 2.1180",
         "Объём подтверждает пробой (1.6× от среднего)",
@@ -101,9 +70,9 @@
       "tf": "15m",
       "side": "SHORT",
       "entry": 7.448318568560301,
-      "entry_kind": "pending",
-      "pending_fill": true,
-      "ttl_deadline": "2026-12-28T23:15:00Z",
+      "entry_kind": "limit",
+      "pending_fill": false,
+      "ttl_deadline": null,
       "sl": 7.522801754245903,
       "effective_stop": 7.522801754245903,
       "tp1": 7.396180338580379,
@@ -114,8 +83,8 @@
       "probability": 73,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-28T19:15:10Z",
-      "current_price": 7.42,
-      "pnl_percent": null,
+      "current_price": 7.442,
+      "pnl_percent": 0.08,
       "reasons": [
         "Цена пробила поддержку 7.4110",
         "Объём подтверждает пробой (1.7× от среднего)",
@@ -129,6 +98,21 @@
     }
   ],
   "history": [
+    {
+      "symbol": "SUI",
+      "tf": "15m",
+      "side": "SHORT",
+      "result": "BE",
+      "status": "be",
+      "entry_kind": "limit",
+      "pnl_percent": 0.43,
+      "r_multiple": 0.42,
+      "setup_type": "Pullback / Structure reaction",
+      "max_tp_hit": 1,
+      "open_time": "2026-12-28T15:45:14Z",
+      "close_time": "2026-12-28T20:03:00Z",
+      "rr": 1.4999999999999931
+    },
     {
       "symbol": "LINK",
       "tf": "15m",
@@ -3113,56 +3097,41 @@
       "open_time": "2026-10-26T07:37:31Z",
       "close_time": "2026-10-26T14:00:22Z",
       "rr": 1.499999999999995
-    },
-    {
-      "symbol": "XRP",
-      "tf": "15m",
-      "side": "SHORT",
-      "result": "SL",
-      "status": "sl",
-      "entry_kind": "limit",
-      "pnl_percent": -1.0,
-      "r_multiple": -1.0,
-      "setup_type": "Pullback / Structure reaction",
-      "max_tp_hit": 0,
-      "open_time": "2026-10-26T08:15:49Z",
-      "close_time": "2026-10-26T12:26:23Z",
-      "rr": 1.500000000000005
     }
   ],
   "stats": {
     "all": {
-      "total": 1200,
+      "total": 1201,
       "tp": 182,
       "sl": 517,
-      "be": 501,
+      "be": 502,
       "winrate": 15.2,
-      "effective_winrate": 56.9,
-      "sum_pnl": -27.12,
-      "r_result": 2.25,
-      "deposit_result": 0.23
+      "effective_winrate": 57.0,
+      "sum_pnl": -26.69,
+      "r_result": 2.67,
+      "deposit_result": 0.27
     },
     "today": {
-      "total": 3,
+      "total": 4,
       "tp": 0,
       "sl": 1,
-      "be": 2,
+      "be": 3,
       "winrate": 0.0,
-      "effective_winrate": 66.7,
-      "sum_pnl": -0.63,
-      "r_result": -0.16,
-      "deposit_result": -0.02
+      "effective_winrate": 75.0,
+      "sum_pnl": -0.19,
+      "r_result": 0.26,
+      "deposit_result": 0.03
     },
     "week": {
-      "total": 16,
+      "total": 17,
       "tp": 2,
       "sl": 9,
-      "be": 5,
-      "winrate": 12.5,
-      "effective_winrate": 43.8,
-      "sum_pnl": -15.63,
-      "r_result": -3.98,
-      "deposit_result": -0.4
+      "be": 6,
+      "winrate": 11.8,
+      "effective_winrate": 47.1,
+      "sum_pnl": -15.19,
+      "r_result": -3.56,
+      "deposit_result": -0.36
     }
   },
   "symbols_30d": [
@@ -3172,14 +3141,14 @@
       "n": 9
     },
     {
+      "symbol": "SUI",
+      "r": 2.34,
+      "n": 4
+    },
+    {
       "symbol": "AVAX",
       "r": 2.14,
       "n": 6
-    },
-    {
-      "symbol": "SUI",
-      "r": 1.92,
-      "n": 3
     },
     {
       "symbol": "BTC",
