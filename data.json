@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:04:03Z",
+  "generated_at": "2026-12-29T14:09:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -12,17 +12,17 @@
       "pending_fill": false,
       "ttl_deadline": null,
       "sl": 0.7077483011547302,
-      "effective_stop": 0.7077483011547302,
+      "effective_stop": 0.6976755096535809,
       "tp1": 0.6945761891916888,
       "tp2": 0.6883775482679046,
       "tp3": 0.6845033976905395,
-      "max_tp_hit": 0,
+      "max_tp_hit": 1,
       "rr": 1.5,
       "probability": 75,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-29T08:01:11Z",
-      "current_price": 0.696,
-      "pnl_percent": 0.57,
+      "current_price": 0.697,
+      "pnl_percent": 0.43,
       "reasons": [
         "Цена пробила поддержку 0.70300",
         "Объём подтверждает пробой (7.6× от среднего)",
