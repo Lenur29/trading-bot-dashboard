@@ -1,8 +1,40 @@
 {
-  "generated_at": "2026-12-29T03:19:01Z",
+  "generated_at": "2026-12-29T08:04:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
-  "active": [],
+  "active": [
+    {
+      "symbol": "GRAM",
+      "tf": "15m",
+      "side": "SHORT",
+      "entry": 0.7040306494682429,
+      "entry_kind": "pending",
+      "pending_fill": true,
+      "ttl_deadline": "2026-12-29T12:00:00Z",
+      "sl": 0.7110709559629254,
+      "effective_stop": 0.7110709559629254,
+      "tp1": 0.6991024349219652,
+      "tp2": 0.6934701897262192,
+      "tp3": 0.689950036478878,
+      "max_tp_hit": 0,
+      "rr": 1.5,
+      "probability": 75,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2026-12-29T08:01:11Z",
+      "current_price": 0.695,
+      "pnl_percent": null,
+      "reasons": [
+        "Цена пробила поддержку 0.70300",
+        "Объём подтверждает пробой (7.6× от среднего)",
+        "Хорошее тело свечи (60%)",
+        "EMA20 < EMA50 < EMA200 — нисходящая структура",
+        "RSI 37.5 — здоровая зона для шорта",
+        "Медвежья свеча подтверждает пробой",
+        "4h согласен с направлением",
+        "BTC согласуется с направлением (-0.72%)"
+      ]
+    }
+  ],
   "history": [
     {
       "symbol": "ADA",
@@ -3063,8 +3095,8 @@
     },
     {
       "symbol": "HBAR",
-      "r": 1.56,
-      "n": 8
+      "r": 1.14,
+      "n": 7
     },
     {
       "symbol": "SOL",
