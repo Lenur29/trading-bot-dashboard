@@ -1,8 +1,40 @@
 {
-  "generated_at": "2026-12-29T15:14:01Z",
+  "generated_at": "2026-12-29T15:19:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
-  "active": [],
+  "active": [
+    {
+      "symbol": "GRAM",
+      "tf": "15m",
+      "side": "SHORT",
+      "entry": 0.6968394801548569,
+      "entry_kind": "pending",
+      "pending_fill": true,
+      "ttl_deadline": "2026-12-29T19:15:00Z",
+      "sl": 0.7051571292861155,
+      "effective_stop": 0.7051571292861155,
+      "tp1": 0.6910171257629758,
+      "tp2": 0.6843630064579689,
+      "tp3": 0.6802041818923396,
+      "max_tp_hit": 0,
+      "rr": 1.5000000000000036,
+      "probability": 80,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2026-12-29T15:15:12Z",
+      "current_price": 0.692,
+      "pnl_percent": null,
+      "reasons": [
+        "Цена пробила поддержку 0.69800",
+        "Уровень 0.69800 тестировался 3 раз",
+        "Объём подтверждает пробой (2.0× от среднего)",
+        "Хорошее тело свечи (50%)",
+        "EMA20 < EMA50 < EMA200 — нисходящая структура",
+        "RSI 35.0 — здоровая зона для шорта",
+        "Медвежья свеча подтверждает пробой",
+        "4h согласен с направлением"
+      ]
+    }
+  ],
   "history": [
     {
       "symbol": "GRAM",
