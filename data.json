@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:59:03Z",
+  "generated_at": "2026-12-30T15:04:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 81,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-30T14:31:11Z",
-      "current_price": 1586.26,
-      "pnl_percent": 0.55,
+      "current_price": 1583.86,
+      "pnl_percent": 0.4,
       "reasons": [
         "Цена пробила сопротивление 1579.77",
         "Уровень 1579.77 тестировался 3 раз",
@@ -3109,11 +3109,6 @@
       "n": 1
     },
     {
-      "symbol": "ADA",
-      "r": -0.12,
-      "n": 4
-    },
-    {
       "symbol": "LINK",
       "r": -0.16,
       "n": 3
@@ -3121,6 +3116,11 @@
     {
       "symbol": "BNB",
       "r": -0.16,
+      "n": 3
+    },
+    {
+      "symbol": "ADA",
+      "r": -0.54,
       "n": 3
     },
     {
