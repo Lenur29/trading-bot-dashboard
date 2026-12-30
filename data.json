@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:14:01Z",
+  "generated_at": "2026-12-30T14:19:01Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [],
@@ -3047,11 +3047,6 @@
       "n": 11
     },
     {
-      "symbol": "SUI",
-      "r": 2.34,
-      "n": 4
-    },
-    {
       "symbol": "AVAX",
       "r": 2.14,
       "n": 6
@@ -3065,6 +3060,11 @@
       "symbol": "HBAR",
       "r": 1.56,
       "n": 8
+    },
+    {
+      "symbol": "SUI",
+      "r": 0.88,
+      "n": 3
     },
     {
       "symbol": "SOL",
