@@ -1,41 +1,24 @@
 {
-  "generated_at": "2026-12-30T15:14:03Z",
+  "generated_at": "2026-12-30T15:19:02Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
-  "active": [
+  "active": [],
+  "history": [
     {
       "symbol": "ETH",
       "tf": "15m",
       "side": "LONG",
-      "entry": 1577.6034247824075,
+      "result": "BE",
+      "status": "be",
       "entry_kind": "limit",
-      "pending_fill": false,
-      "ttl_deadline": null,
-      "sl": 1561.8273905345834,
-      "effective_stop": 1582.3362350567547,
-      "tp1": 1588.6466487558844,
-      "tp2": 1601.2674761541437,
-      "tp3": 1609.1554932780557,
-      "max_tp_hit": 1,
-      "rr": 1.5000000000000053,
-      "probability": 81,
+      "pnl_percent": 0.42,
+      "r_multiple": 0.42,
       "setup_type": "Pullback / Structure reaction",
+      "max_tp_hit": 1,
       "open_time": "2026-12-30T14:31:11Z",
-      "current_price": 1583.39,
-      "pnl_percent": 0.37,
-      "reasons": [
-        "Цена пробила сопротивление 1579.77",
-        "Уровень 1579.77 тестировался 3 раз",
-        "Объём подтверждает пробой (7.5× от среднего)",
-        "EMA20 > EMA50 > EMA200 — восходящая структура",
-        "RSI 66.2 — здоровая зона для лонга",
-        "Бычья свеча подтверждает пробой",
-        "FVG поддерживает направление",
-        "BTC согласуется с направлением (+0.58%)"
-      ]
-    }
-  ],
-  "history": [
+      "close_time": "2026-12-30T15:15:59Z",
+      "rr": 1.5000000000000053
+    },
     {
       "symbol": "ENA",
       "tf": "15m",
@@ -3020,56 +3003,41 @@
       "open_time": "2026-10-29T12:15:47Z",
       "close_time": "2026-10-29T13:51:22Z",
       "rr": 1.5
-    },
-    {
-      "symbol": "XRP",
-      "tf": "15m",
-      "side": "SHORT",
-      "result": "BE",
-      "status": "be",
-      "entry_kind": "limit",
-      "pnl_percent": 0.42,
-      "r_multiple": 0.42,
-      "setup_type": "Pullback / Structure reaction",
-      "max_tp_hit": 1,
-      "open_time": "2026-10-29T08:01:30Z",
-      "close_time": "2026-10-29T13:02:21Z",
-      "rr": 1.5
     }
   ],
   "stats": {
     "all": {
-      "total": 1210,
+      "total": 1211,
       "tp": 182,
       "sl": 522,
-      "be": 506,
+      "be": 507,
       "winrate": 15.0,
       "effective_winrate": 56.9,
-      "sum_pnl": -34.44,
-      "r_result": -0.65,
-      "deposit_result": -0.06
-    },
-    "today": {
-      "total": 3,
-      "tp": 0,
-      "sl": 1,
-      "be": 2,
-      "winrate": 0.0,
-      "effective_winrate": 66.7,
-      "sum_pnl": -3.48,
-      "r_result": -0.16,
+      "sum_pnl": -34.02,
+      "r_result": -0.23,
       "deposit_result": -0.02
     },
+    "today": {
+      "total": 4,
+      "tp": 0,
+      "sl": 1,
+      "be": 3,
+      "winrate": 0.0,
+      "effective_winrate": 75.0,
+      "sum_pnl": -3.06,
+      "r_result": 0.26,
+      "deposit_result": 0.03
+    },
     "week": {
-      "total": 21,
+      "total": 22,
       "tp": 1,
       "sl": 10,
-      "be": 10,
-      "winrate": 4.8,
-      "effective_winrate": 52.4,
-      "sum_pnl": -11.76,
-      "r_result": -4.34,
-      "deposit_result": -0.43
+      "be": 11,
+      "winrate": 4.5,
+      "effective_winrate": 54.5,
+      "sum_pnl": -11.34,
+      "r_result": -3.92,
+      "deposit_result": -0.39
     }
   },
   "symbols_30d": [
@@ -3105,8 +3073,8 @@
     },
     {
       "symbol": "ETH",
-      "r": 0.42,
-      "n": 1
+      "r": 0.84,
+      "n": 2
     },
     {
       "symbol": "LINK",
