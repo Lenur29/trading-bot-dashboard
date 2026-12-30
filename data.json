@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:39:03Z",
+  "generated_at": "2026-12-30T14:44:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -8,9 +8,9 @@
       "tf": "15m",
       "side": "LONG",
       "entry": 1577.6034247824075,
-      "entry_kind": "pending",
-      "pending_fill": true,
-      "ttl_deadline": "2026-12-30T18:30:00Z",
+      "entry_kind": "limit",
+      "pending_fill": false,
+      "ttl_deadline": null,
       "sl": 1561.8273905345834,
       "effective_stop": 1561.8273905345834,
       "tp1": 1588.6466487558844,
@@ -21,8 +21,8 @@
       "probability": 81,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-30T14:31:11Z",
-      "current_price": 1583.55,
-      "pnl_percent": null,
+      "current_price": 1585.98,
+      "pnl_percent": 0.53,
       "reasons": [
         "Цена пробила сопротивление 1579.77",
         "Уровень 1579.77 тестировался 3 раз",
