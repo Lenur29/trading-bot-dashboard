@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:14:01Z",
+  "generated_at": "2026-12-30T22:19:01Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [],
@@ -3047,14 +3047,14 @@
       "n": 11
     },
     {
+      "symbol": "HBAR",
+      "r": 2.56,
+      "n": 7
+    },
+    {
       "symbol": "BTC",
       "r": 1.72,
       "n": 5
-    },
-    {
-      "symbol": "HBAR",
-      "r": 1.56,
-      "n": 8
     },
     {
       "symbol": "AVAX",
@@ -3097,6 +3097,11 @@
       "n": 3
     },
     {
+      "symbol": "LTC",
+      "r": -2.58,
+      "n": 4
+    },
+    {
       "symbol": "DOT",
       "r": -3.16,
       "n": 6
@@ -3104,11 +3109,6 @@
     {
       "symbol": "ENA",
       "r": -3.22,
-      "n": 5
-    },
-    {
-      "symbol": "LTC",
-      "r": -3.58,
       "n": 5
     },
     {
