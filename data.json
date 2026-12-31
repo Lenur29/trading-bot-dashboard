@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:09:03Z",
+  "generated_at": "2026-12-31T15:14:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,7 +21,7 @@
       "probability": 75,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-31T11:46:16Z",
-      "current_price": 61.2,
+      "current_price": 60.97,
       "pnl_percent": null,
       "reasons": [
         "Цена пробила сопротивление 60.9200",
@@ -3134,11 +3134,6 @@
       "n": 7
     },
     {
-      "symbol": "ENA",
-      "r": -3.22,
-      "n": 5
-    },
-    {
       "symbol": "NEAR",
       "r": -3.36,
       "n": 15
@@ -3147,6 +3142,11 @@
       "symbol": "LTC",
       "r": -3.58,
       "n": 5
+    },
+    {
+      "symbol": "ENA",
+      "r": -4.0,
+      "n": 4
     },
     {
       "symbol": "DOT",
