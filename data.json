@@ -1,8 +1,40 @@
 {
-  "generated_at": "2026-12-31T09:14:01Z",
+  "generated_at": "2026-12-31T09:19:03Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
-  "active": [],
+  "active": [
+    {
+      "symbol": "DOT",
+      "tf": "15m",
+      "side": "LONG",
+      "entry": 0.5474194484629723,
+      "entry_kind": "pending",
+      "pending_fill": true,
+      "ttl_deadline": "2026-12-31T13:15:00Z",
+      "sl": 0.5419452539783426,
+      "effective_stop": 0.5419452539783426,
+      "tp1": 0.5512513846022131,
+      "tp2": 0.5556307401899169,
+      "tp3": 0.5583678374322317,
+      "max_tp_hit": 0,
+      "rr": 1.5,
+      "probability": 75,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2026-12-31T09:15:09Z",
+      "current_price": 0.5488,
+      "pnl_percent": null,
+      "reasons": [
+        "Цена пробила сопротивление 0.54920",
+        "Объём подтверждает пробой (1.7× от среднего)",
+        "Хорошее тело свечи (67%)",
+        "EMA20 > EMA50 > EMA200 — восходящая структура",
+        "RSI 58.2 — здоровая зона для лонга",
+        "Бычья свеча подтверждает пробой",
+        "FVG поддерживает направление",
+        "Активная торговая сессия"
+      ]
+    }
+  ],
   "history": [
     {
       "symbol": "AVAX",
