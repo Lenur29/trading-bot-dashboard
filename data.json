@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:44:04Z",
+  "generated_at": "2026-12-31T12:49:04Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 75,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-31T09:15:09Z",
-      "current_price": 0.5475,
-      "pnl_percent": 0.01,
+      "current_price": 0.5477,
+      "pnl_percent": 0.05,
       "reasons": [
         "Цена пробила сопротивление 0.54920",
         "Объём подтверждает пробой (1.7× от среднего)",
@@ -52,7 +52,7 @@
       "probability": 79,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-31T11:45:11Z",
-      "current_price": 41.59,
+      "current_price": 41.55,
       "pnl_percent": null,
       "reasons": [
         "Цена пробила сопротивление 41.4700",
@@ -83,7 +83,7 @@
       "probability": 75,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-31T11:46:16Z",
-      "current_price": 62.08,
+      "current_price": 62.27,
       "pnl_percent": null,
       "reasons": [
         "Цена пробила сопротивление 60.9200",
@@ -94,6 +94,37 @@
         "Бычья свеча подтверждает пробой",
         "FVG поддерживает направление",
         "⚠️ Встречный Order Block рядом"
+      ]
+    },
+    {
+      "symbol": "BNB",
+      "tf": "15m",
+      "side": "LONG",
+      "entry": 474.39884721565954,
+      "entry_kind": "pending",
+      "pending_fill": true,
+      "ttl_deadline": "2026-12-31T16:45:00Z",
+      "sl": 469.6548587435029,
+      "effective_stop": 469.6548587435029,
+      "tp1": 477.7196391461692,
+      "tp2": 481.51482992389447,
+      "tp3": 483.8868241599728,
+      "max_tp_hit": 0,
+      "rr": 1.5,
+      "probability": 84,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2026-12-31T12:45:15Z",
+      "current_price": 474.94,
+      "pnl_percent": null,
+      "reasons": [
+        "Цена пробила сопротивление 475.180",
+        "Уровень 475.180 тестировался 3 раз",
+        "Объём подтверждает пробой (2.1× от среднего)",
+        "Сильное тело свечи (72%)",
+        "EMA20 > EMA50 > EMA200 — восходящая структура",
+        "RSI 55.8 — здоровая зона для лонга",
+        "Бычья свеча подтверждает пробой",
+        "FVG поддерживает, но есть встречный FVG в зоне риска"
       ]
     }
   ],
