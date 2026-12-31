@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:39:02Z",
+  "generated_at": "2026-12-31T22:44:02Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [],
@@ -3088,8 +3088,8 @@
     },
     {
       "symbol": "BNB",
-      "r": -1.16,
-      "n": 4
+      "r": -1.58,
+      "n": 3
     },
     {
       "symbol": "XRP",
