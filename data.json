@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:34:04Z",
+  "generated_at": "2026-12-31T14:39:04Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 79,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-31T11:45:11Z",
-      "current_price": 41.4,
-      "pnl_percent": 0.14,
+      "current_price": 41.41,
+      "pnl_percent": 0.17,
       "reasons": [
         "Цена пробила сопротивление 41.4700",
         "Сильное тело свечи (97%)",
@@ -52,7 +52,7 @@
       "probability": 75,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-31T11:46:16Z",
-      "current_price": 62.72,
+      "current_price": 62.61,
       "pnl_percent": null,
       "reasons": [
         "Цена пробила сопротивление 60.9200",
@@ -83,8 +83,8 @@
       "probability": 84,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2026-12-31T12:45:15Z",
-      "current_price": 473.36,
-      "pnl_percent": -0.22,
+      "current_price": 473.71,
+      "pnl_percent": -0.15,
       "reasons": [
         "Цена пробила сопротивление 475.180",
         "Уровень 475.180 тестировался 3 раз",
@@ -3196,6 +3196,11 @@
       "n": 4
     },
     {
+      "symbol": "AAVE",
+      "r": -3.12,
+      "n": 7
+    },
+    {
       "symbol": "ENA",
       "r": -3.22,
       "n": 5
@@ -3204,11 +3209,6 @@
       "symbol": "NEAR",
       "r": -3.36,
       "n": 15
-    },
-    {
-      "symbol": "AAVE",
-      "r": -4.12,
-      "n": 8
     },
     {
       "symbol": "DOT",
