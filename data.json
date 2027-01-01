@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:09:01Z",
+  "generated_at": "2027-01-01T00:59:01Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [],
@@ -3043,8 +3043,8 @@
   "symbols_30d": [
     {
       "symbol": "GRAM",
-      "r": 3.9,
-      "n": 11
+      "r": 4.9,
+      "n": 10
     },
     {
       "symbol": "HBAR",
