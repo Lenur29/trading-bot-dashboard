@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:09:01Z",
+  "generated_at": "2027-01-01T15:39:02Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [],
@@ -3087,12 +3087,12 @@
       "n": 3
     },
     {
-      "symbol": "BNB",
-      "r": -1.58,
-      "n": 3
+      "symbol": "XRP",
+      "r": -0.58,
+      "n": 2
     },
     {
-      "symbol": "XRP",
+      "symbol": "BNB",
       "r": -1.58,
       "n": 3
     },
@@ -3108,8 +3108,8 @@
     },
     {
       "symbol": "LTC",
-      "r": -3.58,
-      "n": 5
+      "r": -4.0,
+      "n": 4
     },
     {
       "symbol": "ENA",
