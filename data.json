@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T13:59:04Z",
+  "generated_at": "2027-01-02T14:04:04Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 81,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2027-01-01T22:45:07Z",
-      "current_price": 39.02,
-      "pnl_percent": -0.75,
+      "current_price": 39.03,
+      "pnl_percent": -0.77,
       "reasons": [
         "Цена пробила поддержку 39.5700",
         "Объём подтверждает пробой (2.7× от среднего)",
@@ -52,8 +52,8 @@
       "probability": 74,
       "setup_type": "Trend continuation",
       "open_time": "2027-01-01T22:46:09Z",
-      "current_price": 0.04113,
-      "pnl_percent": 1.49,
+      "current_price": 0.04104,
+      "pnl_percent": 1.7,
       "reasons": [
         "Цена пробила поддержку 0.04236",
         "Объём подтверждает пробой (2.1× от среднего)",
@@ -83,7 +83,7 @@
       "probability": 78,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2027-01-02T12:45:17Z",
-      "current_price": 0.5193,
+      "current_price": 0.5197,
       "pnl_percent": null,
       "reasons": [
         "Цена пробила поддержку 0.51990",
@@ -94,6 +94,37 @@
         "Медвежья свеча подтверждает пробой",
         "4h согласен с направлением",
         "BTC согласуется с направлением (-0.38%)"
+      ]
+    },
+    {
+      "symbol": "ETH",
+      "tf": "15m",
+      "side": "SHORT",
+      "entry": 1527.6971085426242,
+      "entry_kind": "pending",
+      "pending_fill": true,
+      "ttl_deadline": "2027-01-02T18:00:00Z",
+      "sl": 1542.9740796280505,
+      "effective_stop": 1542.9740796280505,
+      "tp1": 1517.0032287828258,
+      "tp2": 1504.7816519144847,
+      "tp3": 1497.1431663717715,
+      "max_tp_hit": 0,
+      "rr": 1.5,
+      "probability": 85,
+      "setup_type": "Pullback / Structure reaction",
+      "open_time": "2027-01-02T14:01:12Z",
+      "current_price": 1523.58,
+      "pnl_percent": null,
+      "reasons": [
+        "Цена пробила поддержку 1524.52",
+        "Объём подтверждает пробой (1.8× от среднего)",
+        "Сильное тело свечи (70%)",
+        "EMA20 < EMA50 < EMA200 — нисходящая структура",
+        "RSI 43.5 — здоровая зона для шорта",
+        "Медвежья свеча подтверждает пробой",
+        "FVG поддерживает направление",
+        "Order Block поддерживает направление"
       ]
     }
   ],
@@ -3191,14 +3222,14 @@
       "n": 2
     },
     {
+      "symbol": "AAVE",
+      "r": -2.12,
+      "n": 6
+    },
+    {
       "symbol": "NEAR",
       "r": -2.78,
       "n": 13
-    },
-    {
-      "symbol": "AAVE",
-      "r": -3.12,
-      "n": 7
     },
     {
       "symbol": "INJ",
