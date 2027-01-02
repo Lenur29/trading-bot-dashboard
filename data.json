@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T17:49:04Z",
+  "generated_at": "2027-01-02T17:54:07Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 81,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2027-01-01T22:45:07Z",
-      "current_price": 39.12,
-      "pnl_percent": -1.01,
+      "current_price": 39.36,
+      "pnl_percent": -1.63,
       "reasons": [
         "Цена пробила поддержку 39.5700",
         "Объём подтверждает пробой (2.7× от среднего)",
@@ -32,37 +32,6 @@
         "Медвежья свеча подтверждает пробой",
         "4h согласен с направлением",
         "FVG поддерживает направление"
-      ]
-    },
-    {
-      "symbol": "HBAR",
-      "tf": "15m",
-      "side": "SHORT",
-      "entry": 0.04175,
-      "entry_kind": "fallback",
-      "pending_fill": false,
-      "ttl_deadline": null,
-      "sl": 0.04359671334197012,
-      "effective_stop": 0.041195985997408965,
-      "tp1": 0.04045730066062092,
-      "tp2": 0.038979929987044824,
-      "tp3": 0.038056573316059765,
-      "max_tp_hit": 1,
-      "rr": 1.5,
-      "probability": 74,
-      "setup_type": "Trend continuation",
-      "open_time": "2027-01-01T22:46:09Z",
-      "current_price": 0.04103,
-      "pnl_percent": 1.72,
-      "reasons": [
-        "Цена пробила поддержку 0.04236",
-        "Объём подтверждает пробой (2.1× от среднего)",
-        "EMA20 < EMA50 < EMA200 — нисходящая структура",
-        "RSI 26.6 — здоровая зона для шорта",
-        "Медвежья свеча подтверждает пробой",
-        "4h согласен с направлением",
-        "FVG поддерживает направление",
-        "BTC согласуется с направлением (-0.67%)"
       ]
     },
     {
@@ -83,7 +52,7 @@
       "probability": 85,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2027-01-02T14:01:12Z",
-      "current_price": 1505.62,
+      "current_price": 1511.67,
       "pnl_percent": null,
       "reasons": [
         "Цена пробила поддержку 1524.52",
@@ -98,6 +67,21 @@
     }
   ],
   "history": [
+    {
+      "symbol": "HBAR",
+      "tf": "15m",
+      "side": "SHORT",
+      "result": "BE",
+      "status": "be",
+      "entry_kind": "fallback",
+      "pnl_percent": 1.86,
+      "r_multiple": 0.42,
+      "setup_type": "Trend continuation",
+      "max_tp_hit": 1,
+      "open_time": "2027-01-01T22:46:09Z",
+      "close_time": "2027-01-02T17:50:59Z",
+      "rr": 1.5
+    },
     {
       "symbol": "SUI",
       "tf": "15m",
@@ -3082,56 +3066,41 @@
       "open_time": "2026-10-30T16:00:32Z",
       "close_time": "2026-10-30T22:40:22Z",
       "rr": 1.5
-    },
-    {
-      "symbol": "SOL",
-      "tf": "15m",
-      "side": "SHORT",
-      "result": "BE",
-      "status": "be",
-      "entry_kind": "limit",
-      "pnl_percent": 1.08,
-      "r_multiple": 0.78,
-      "setup_type": "Pullback / Structure reaction",
-      "max_tp_hit": 2,
-      "open_time": "2026-10-30T15:00:37Z",
-      "close_time": "2026-10-30T21:35:22Z",
-      "rr": 1.5
     }
   ],
   "stats": {
     "all": {
-      "total": 1220,
+      "total": 1221,
       "tp": 182,
       "sl": 530,
-      "be": 508,
+      "be": 509,
       "winrate": 14.9,
       "effective_winrate": 56.6,
-      "sum_pnl": -47.07,
-      "r_result": -7.81,
-      "deposit_result": -0.78
+      "sum_pnl": -45.21,
+      "r_result": -7.39,
+      "deposit_result": -0.74
     },
     "today": {
-      "total": 1,
+      "total": 2,
       "tp": 0,
       "sl": 0,
-      "be": 1,
+      "be": 2,
       "winrate": 0.0,
       "effective_winrate": 100.0,
-      "sum_pnl": 0.42,
-      "r_result": 0.42,
-      "deposit_result": 0.04
+      "sum_pnl": 2.28,
+      "r_result": 0.84,
+      "deposit_result": 0.08
     },
     "week": {
-      "total": 26,
+      "total": 27,
       "tp": 0,
       "sl": 14,
-      "be": 12,
+      "be": 13,
       "winrate": 0.0,
-      "effective_winrate": 46.2,
-      "sum_pnl": -19.29,
-      "r_result": -8.96,
-      "deposit_result": -0.9
+      "effective_winrate": 48.1,
+      "sum_pnl": -17.44,
+      "r_result": -8.54,
+      "deposit_result": -0.85
     }
   },
   "symbols_30d": [
@@ -3142,8 +3111,8 @@
     },
     {
       "symbol": "HBAR",
-      "r": 2.14,
-      "n": 6
+      "r": 2.56,
+      "n": 7
     },
     {
       "symbol": "BTC",
