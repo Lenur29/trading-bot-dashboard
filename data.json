@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T16:44:04Z",
+  "generated_at": "2027-01-02T16:49:04Z",
   "timezone": "Europe/Kyiv",
   "default_risk_pct": 0.1,
   "active": [
@@ -21,8 +21,8 @@
       "probability": 81,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2027-01-01T22:45:07Z",
-      "current_price": 38.77,
-      "pnl_percent": -0.1,
+      "current_price": 38.76,
+      "pnl_percent": -0.08,
       "reasons": [
         "Цена пробила поддержку 39.5700",
         "Объём подтверждает пробой (2.7× от среднего)",
@@ -52,8 +52,8 @@
       "probability": 74,
       "setup_type": "Trend continuation",
       "open_time": "2027-01-01T22:46:09Z",
-      "current_price": 0.04057,
-      "pnl_percent": 2.83,
+      "current_price": 0.04058,
+      "pnl_percent": 2.8,
       "reasons": [
         "Цена пробила поддержку 0.04236",
         "Объём подтверждает пробой (2.1× от среднего)",
@@ -63,37 +63,6 @@
         "4h согласен с направлением",
         "FVG поддерживает направление",
         "BTC согласуется с направлением (-0.67%)"
-      ]
-    },
-    {
-      "symbol": "SUI",
-      "tf": "15m",
-      "side": "SHORT",
-      "entry": 0.5210277290647118,
-      "entry_kind": "pending",
-      "pending_fill": true,
-      "ttl_deadline": "2027-01-02T16:45:00Z",
-      "sl": 0.526238006355359,
-      "effective_stop": 0.526238006355359,
-      "tp1": 0.5173805349612588,
-      "tp2": 0.5132123131287412,
-      "tp3": 0.5106071744834175,
-      "max_tp_hit": 0,
-      "rr": 1.5000000000000089,
-      "probability": 78,
-      "setup_type": "Pullback / Structure reaction",
-      "open_time": "2027-01-02T12:45:17Z",
-      "current_price": 0.5116,
-      "pnl_percent": null,
-      "reasons": [
-        "Цена пробила поддержку 0.51990",
-        "Объём выше среднего (1.5×)",
-        "Сильное тело свечи (81%)",
-        "EMA20 < EMA50 < EMA200 — нисходящая структура",
-        "RSI 39.3 — здоровая зона для шорта",
-        "Медвежья свеча подтверждает пробой",
-        "4h согласен с направлением",
-        "BTC согласуется с направлением (-0.38%)"
       ]
     },
     {
@@ -114,7 +83,7 @@
       "probability": 85,
       "setup_type": "Pullback / Structure reaction",
       "open_time": "2027-01-02T14:01:12Z",
-      "current_price": 1492.06,
+      "current_price": 1489.82,
       "pnl_percent": null,
       "reasons": [
         "Цена пробила поддержку 1524.52",
@@ -129,6 +98,21 @@
     }
   ],
   "history": [
+    {
+      "symbol": "SUI",
+      "tf": "15m",
+      "side": "SHORT",
+      "result": "CANCEL",
+      "status": "cancelled",
+      "entry_kind": "cancelled",
+      "pnl_percent": 0,
+      "r_multiple": 0.0,
+      "setup_type": "Pullback / Structure reaction",
+      "max_tp_hit": 0,
+      "open_time": "2027-01-02T12:45:17Z",
+      "close_time": "2027-01-02T16:46:00Z",
+      "rr": 1.5000000000000089
+    },
     {
       "symbol": "LINK",
       "tf": "15m",
@@ -3112,21 +3096,6 @@
       "max_tp_hit": 2,
       "open_time": "2026-10-30T15:00:37Z",
       "close_time": "2026-10-30T21:35:22Z",
-      "rr": 1.5
-    },
-    {
-      "symbol": "BTC",
-      "tf": "15m",
-      "side": "SHORT",
-      "result": "BE",
-      "status": "be",
-      "entry_kind": "fallback",
-      "pnl_percent": 0.8,
-      "r_multiple": 0.42,
-      "setup_type": "Pullback / Structure reaction",
-      "max_tp_hit": 1,
-      "open_time": "2026-10-30T09:15:38Z",
-      "close_time": "2026-10-30T19:50:23Z",
       "rr": 1.5
     }
   ],
